@@ -20,6 +20,10 @@ import {
   csvDownload,
   number,
   useApi,
+  useLive,
+  LiveBadge,
+  ago,
+  type LiveFeed,
 } from './ui';
 import { Breakdown, Heatmap, IndiaMap, SearchDrug, Timeline } from './charts';
 import type { Geo, Signal, Trends } from './types';
@@ -76,14 +80,17 @@ export function Dashboard() {
   Object.entries(f).forEach(([k, v]) => {
     if (v) base.set(k, v);
   });
-  const trends = useApi<Trends>('/api/trends?' + base),
-    geo = useApi<Geo>('/api/geo/summary?' + base);
+  const live = useLive(cohort ?? 'include');
+  const trends = useApi<Trends>('/api/trends?' + base, live.tick),
+    geo = useApi<Geo>('/api/geo/summary?' + base, live.tick);
   const query = new URLSearchParams(base);
   query.set('page', String(page));
   query.set('limit', '12');
   query.set('sort', sort);
+  query.set('group', 'pair');
   const signals = useApi<{ items: Signal[]; total: number }>(
     '/api/signals?' + query,
+    live.tick,
   );
   const series = trends.data?.series ?? [],
     showN = index || series.length;
@@ -137,7 +144,11 @@ export function Dashboard() {
   );
   return (
     <main className="pw-work">
-      <PageTitle title="Signal dashboard" path="Surveillance">
+      <PageTitle
+        title="Signal dashboard"
+        path="Surveillance"
+        actions={<LiveBadge online={live.online} seenAt={live.seenAt} />}
+      >
         Explore medicine safety reports across India. Select a signal to inspect
         its evidence.
       </PageTitle>
@@ -204,6 +215,7 @@ export function Dashboard() {
             </div>
           ))}
         </div>
+        <IncomingReports feed={live.feed} />
         <details className="pw-filters">
           <summary>
             <SlidersHorizontal
@@ -349,8 +361,10 @@ export function Dashboard() {
                     </div>
                     <p className="pw-help">
                       {s.scope_type === 'global'
-                        ? 'All cohorts'
-                        : s.scope_value}{' '}
+                        ? 'All reports'
+                        : s.scope_value}
+                      {(s.strata ?? 1) > 1 &&
+                        ' (+' + ((s.strata ?? 1) - 1) + ' subgroups)'}{' '}
                       · {number(s.n_reports, 0)} reports · ROR lower bound{' '}
                       {number(s.ror_ci_low)}
                     </p>
@@ -502,7 +516,12 @@ export function Dashboard() {
                         {s.generic_name} · {s.meddra_pt}
                       </Link>
                     </td>
-                    <td>{s.scope_type === 'global' ? 'All' : s.scope_value}</td>
+                    <td>
+                      {s.scope_type === 'global' ? 'All' : s.scope_value}
+                      {(s.strata ?? 1) > 1 && (
+                        <span className="pw-help"> +{(s.strata ?? 1) - 1}</span>
+                      )}
+                    </td>
                     <td>{number(s.n_reports, 0)}</td>
                     <td>{number(s.prr)}</td>
                     <td>
@@ -581,5 +600,64 @@ function Spark({ signal }: { signal: Signal }) {
           .join(' ')}
       />
     </svg>
+  );
+}
+
+/** Newest reports as they arrive; new rows flash briefly. */
+function IncomingReports({ feed }: { feed?: LiveFeed }) {
+  const [seen, setSeen] = useState<Set<string> | null>(null);
+  const [fresh, setFresh] = useState<Set<string>>(new Set());
+  useEffect(() => {
+    if (!feed) return;
+    const ids = feed.latest.map((r) => r.id);
+    if (seen) {
+      const added = ids.filter((id) => !seen.has(id));
+      if (added.length) {
+        setFresh(new Set(added));
+        const t = setTimeout(() => setFresh(new Set()), 4000);
+        setSeen(new Set([...seen, ...ids]));
+        return () => clearTimeout(t);
+      }
+    } else setSeen(new Set(ids));
+  }, [feed, seen]);
+  if (!feed) return null;
+  return (
+    <section className="pw-card">
+      <div className="pw-cardhead">
+        <h2>Incoming reports</h2>
+        <span className="pw-help">
+          {number(feed.submitted, 0)} submitted through PharmaWatch ·{' '}
+          {number(feed.last_24h, 0)} in the last 24 h
+        </span>
+      </div>
+      {feed.latest.length ? (
+        <ul className="pw-feed">
+          {feed.latest.slice(0, 6).map((r) => (
+            <li key={r.id} className={fresh.has(r.id) ? 'fresh' : undefined}>
+              <span className="pw-feed-time">
+                {ago(r.created_at, new Date(feed.server_time).getTime())}
+              </span>
+              <span className="pw-feed-main">
+                <strong>
+                  {(r.drugs ?? []).join(' + ') || 'Unknown medicine'}
+                </strong>
+                {' · '}
+                {(r.symptoms ?? []).join(', ')}
+              </span>
+              <span className="pw-feed-meta">
+                {r.state ?? 'State not given'} · {r.severity}
+                {r.simulated && <em> · demo</em>}
+              </span>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <Empty>
+          No reports have been submitted on this deployment yet.{' '}
+          <Link href="/report">Submit one</Link> and it appears here within
+          seconds.
+        </Empty>
+      )}
+    </section>
   );
 }

@@ -13,6 +13,7 @@ import { hybridExtract } from '@/lib/extraction';
 import { extract } from '@/lib/normalize';
 import { recomputeAffected } from '@/lib/recompute';
 import { seriousness } from '@/lib/severity';
+import { ensureLabels } from '@/lib/labels';
 import locations from '@/data/locations.json';
 function controlled(input: string | undefined, choices: string[]) {
   const v = input?.trim().toLowerCase();
@@ -122,6 +123,8 @@ export async function reportPOST(req: Request) {
         value: x.contribution,
       })),
     };
+    // Check current FDA labels for these ingredients (bounded; soft-fails).
+    await ensureLabels(drugs);
     const result = await sql.begin(async (tx) => {
       await tx`select pg_advisory_xact_lock(hashtext('pw:session'),hashtext(${session}))`;
       const approved =
@@ -148,7 +151,7 @@ export async function reportPOST(req: Request) {
         }
       }
       const feedback =
-        await tx`select d.id drug_id,d.generic_name drug,p.id pt,count(k.source)>0 known,coalesce(array_agg(k.source order by k.source) filter(where k.source is not null),'{}') sources from drugs d cross join symptoms p left join known_effects k on k.drug_id=d.id and k.symptom_id=p.id where d.id in ${tx(drugs)} and p.id in ${tx(pts)} group by d.id,p.id order by d.id,p.id`;
+        await tx`select d.id drug_id,d.generic_name drug,p.id pt,count(k.source)>0 known,coalesce(array_agg(k.source order by k.source) filter(where k.source is not null),'{}') sources,exists(select 1 from known_effects c where c.drug_id=d.id) covered from drugs d cross join symptoms p left join known_effects k on k.drug_id=d.id and k.symptom_id=p.id where d.id in ${tx(drugs)} and p.id in ${tx(pts)} group by d.id,p.id order by d.id,p.id`;
       const previous = await tx`select r.id,r.fingerprint,r.details,
     array(select symptom_id from report_symptoms where report_id=r.id order by symptom_id) symptoms
     from reports r where r.session_token=${session} and r.onset_date=${data.onset_date} and r.is_simulated=${simulated} and r.created_at>now()-interval '24 hours' and array(select drug_id from report_drugs where report_id=r.id order by drug_id)=${tx.array(drugs)}::text[]`;

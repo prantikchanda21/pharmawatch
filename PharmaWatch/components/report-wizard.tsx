@@ -49,7 +49,13 @@ type Draft = {
 };
 type Receipt = {
   id: string;
-  feedback: { drug: string; pt: string; known: boolean; sources: string[] }[];
+  feedback: {
+    drug: string;
+    pt: string;
+    known: boolean;
+    sources: string[];
+    covered?: boolean;
+  }[];
   seriousness: {
     probability: number;
     contributions: { feature: string; value?: number; contribution?: number }[];
@@ -1323,10 +1329,19 @@ function ReceiptView({
       ') ' +
       formatDose(m),
   );
-  const known = (flag: boolean) =>
-    flag
+  // `covered === false`: the reference set has no entries for this medicine,
+  // so "unlisted" would wrongly suggest the effect is not known.
+  const status = (r: { known: boolean; covered?: boolean }) =>
+    r.known
       ? t('Listed in source', 'स्रोत में सूचीबद्ध')
-      : t('Unlisted in loaded sources', 'उपलब्ध स्रोतों में नहीं मिला');
+      : r.covered === false
+        ? t(
+            'No reference data for this medicine yet',
+            'इस दवा के लिए संदर्भ डेटा अभी नहीं है',
+          )
+        : t('Unlisted in loaded sources', 'उपलब्ध स्रोतों में नहीं मिला');
+  const statusClass = (r: { known: boolean; covered?: boolean }) =>
+    r.known ? 'pw-listed' : r.covered === false ? 'pw-nodata' : 'pw-unlisted';
   function download() {
     const lines = [
       'PharmaWatch | Anonymous side-effect report',
@@ -1343,7 +1358,7 @@ function ReceiptView({
           ' / ' +
           r.pt +
           ' — ' +
-          known(r.known) +
+          status(r) +
           (r.sources?.length ? ' (' + r.sources.join(', ') + ')' : ''),
       ),
       '',
@@ -1399,9 +1414,7 @@ function ReceiptView({
                 <small>{r.drug}</small>
               </div>
               <div>
-                <span className={r.known ? 'pw-listed' : 'pw-unlisted'}>
-                  {known(r.known)}
-                </span>
+                <span className={statusClass(r)}>{status(r)}</span>
                 <small>{r.sources?.join(' · ')}</small>
               </div>
             </div>

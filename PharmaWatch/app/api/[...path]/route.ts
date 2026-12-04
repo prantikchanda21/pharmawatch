@@ -32,6 +32,7 @@ import { liveFDA } from '@/lib/live';
 import { ready } from '@/lib/bootstrap';
 import { llmModel, llmProvider } from '@/lib/llm';
 import { dbMode } from '@/lib/db';
+import { ensureLabel, ensureLabels } from '@/lib/labels';
 import { reportPOST } from '@/lib/handlers/reports';
 import { loginPOST } from '@/lib/handlers/login';
 import { logoutPOST } from '@/lib/handlers/logout';
@@ -118,6 +119,29 @@ export async function GET(req: Request, context: Context) {
         ...counts,
       });
     }
+    if (key === 'live') {
+      // Cheap change feed for real-time screens: revision + newest reports.
+      const [[rev], latest, [counts]] = await Promise.all([
+        sql`select database_id::text||'/'||revision::text as revision from dashboard_revision where id=1`,
+        sql`select r.id,r.created_at,r.state,r.severity,r.is_simulated simulated,
+            (select array_agg(d.generic_name order by d.generic_name) from report_drugs x join drugs d on d.id=x.drug_id where x.report_id=r.id) drugs,
+            (select array_agg(y.meddra_pt order by y.meddra_pt) from report_symptoms rs join symptoms y on y.id=rs.symptom_id where rs.report_id=r.id) symptoms
+          from reports r where not exists(select 1 from seed_report_ids i where i.id=r.id)
+          ${f.simulated === 'exclude' ? sql`and not r.is_simulated` : sql``}
+          order by r.created_at desc,r.id limit 8`,
+        sql`select (select count(*)::int from reports ${f.simulated === 'exclude' ? sql`where not is_simulated` : sql``}) reports,
+            (select count(*)::int from reports r where not exists(select 1 from seed_report_ids i where i.id=r.id)) submitted,
+            (select count(*)::int from reports r where r.created_at > now() - interval '24 hours'
+              and not exists(select 1 from seed_report_ids i where i.id=r.id)) last_24h,
+            (select count(*)::int from label_cache where status='found') labels`,
+      ]);
+      return json({
+        ...rev,
+        ...counts,
+        latest,
+        server_time: new Date().toISOString(),
+      });
+    }
     if (key === 'drugs/search') {
       const { q, country } = z
         .object({
@@ -132,6 +156,9 @@ export async function GET(req: Request, context: Context) {
       return json({ items: q ? await searchDrugs(q, country) : [] });
     }
     if (path[0] === 'drugs' && path.length === 2) {
+      const [match] =
+        await sql`select id from drugs where id=${idSchema.parse(path[1])} or lower(generic_name)=lower(${path[1]}) limit 1`;
+      if (match) await ensureLabels([match.id]);
       const item = await drugProfile(
         idSchema.parse(path[1]),
         cohortSchema.parse(f.simulated),
@@ -146,6 +173,7 @@ export async function GET(req: Request, context: Context) {
       const [drug] =
         await sql`select id from drugs where id=${id} or lower(generic_name)=lower(${id}) limit 1`;
       if (!drug) throw notFound();
+      await ensureLabels([drug.id]);
       return json(await comparison(drug.id, cohortSchema.parse(f.simulated)));
     }
     if (key === 'signals') return json(await signalList(signalQuery.parse(f)));
@@ -285,10 +313,38 @@ export async function POST(req: Request, context: Context) {
       revalidateTag('pharma-analytics');
       return json({ queued: true });
     }
-    if (!['admin/recompute', 'admin/reviews', 'admin/brands'].includes(key))
+    if (
+      ![
+        'admin/recompute',
+        'admin/reviews',
+        'admin/brands',
+        'admin/labels',
+      ].includes(key)
+    )
       throw notFound();
     await requireAdmin(req);
     await guardWrite(req);
+    if (key === 'admin/labels') {
+      // Refresh FDA label coverage for every ingredient (4 at a time).
+      const ids = (await sql`select id from drugs order by id`).map(
+        (x) => x.id as string,
+      );
+      const results: Awaited<ReturnType<typeof ensureLabel>>[] = [];
+      for (let i = 0; i < ids.length; i += 4)
+        results.push(
+          ...(await Promise.all(
+            ids.slice(i, i + 4).map((id) => ensureLabel(id, { force: true })),
+          )),
+        );
+      revalidateTag('pharma-analytics');
+      return json({
+        checked: results.length,
+        found: results.filter((r) => r.status === 'found').length,
+        not_found: results.filter((r) => r.status === 'not_found').length,
+        errors: results.filter((r) => r.status === 'error').length,
+        terms: results.reduce((n, r) => n + r.matched, 0),
+      });
+    }
     if (key === 'admin/recompute') {
       const result = await recomputeAll();
       revalidateTag('pharma-analytics');

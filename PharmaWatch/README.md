@@ -35,6 +35,13 @@ The embedded database lives in each warm server instance: new submissions persis
 | PW_AUTO_SETUP=0 | Disable automatic migration/seeding if you manage the database yourself. |
 | PW_DISABLE_DEMO_ADMIN=1 | Disable the demo analyst password when ADMIN_PASSWORD is unset. |
 
+## Live data and real time
+
+- **FDA labels for any medicine.** When a report, drug page or comparison needs an ingredient, PharmaWatch fetches its current US label from openFDA (`drug/label`). It matches adverse-event terms in the boxed warning, adverse reactions, warnings and "stop use" sections, and stores them as known effects linked to DailyMed. Signals for those pairs stop showing as "possible new". Lookups are cached for 30 days per ingredient, and `npm run build` prefetches all ingredients when openFDA is reachable. Analysts can force a refresh from the analyst page. Ingredients without a US label (for example domperidone) are shown as having no reference data, not as "unlisted".
+- **Live FAERS counts** load automatically on each drug page.
+- **Real-time dashboard.** `/api/live` returns the database revision and the newest genuine submissions. The dashboard and home page poll it every 5–8 seconds and refresh their figures without reloading. New reports appear in "Incoming reports" within seconds. Seeded demo reports are excluded from that feed.
+- **One row per drug–symptom pair.** Signal lists group the overall and subgroup views of a pair (`?group=pair`), showing "+N subgroups" instead of repeating the pair.
+
 ## Run locally
 
 Node 22.12+ and npm. No database required.

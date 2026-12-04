@@ -38,6 +38,8 @@ export const signalQuery = z.object({
   from: z.string().date().optional(),
   to: z.string().date().optional(),
   flagged: z.enum(['true', 'false', 'all']).default('true'),
+  // pair: one row per drug–symptom pair (overall view preferred), with its strata.
+  group: z.enum(['pair', 'none']).default('none'),
 });
 export type SignalQuery = z.infer<typeof signalQuery>;
 export async function signalList(f: SignalQuery, exporting = false) {
@@ -60,11 +62,29 @@ export async function signalList(f: SignalQuery, exporting = false) {
       ? sql`coalesce((s.evidence_json->>'emerging')::boolean,false) desc,
     s.anomaly_score desc nulls last,s.prr_lower desc nulls last`
       : sql`${sql('s.' + f.sort)} desc nulls last`;
-  const [items, [n]] = await Promise.all([
-    sql`select s.*,d.generic_name,y.meddra_pt from signals s join drugs d on d.id=s.drug_id join symptoms y on y.id=s.symptom_id
-      where ${filter} order by ${order},s.id limit ${exporting ? 5000 : f.limit} offset ${exporting ? 0 : (f.page - 1) * f.limit}`,
-    sql`select count(*)::int total from signals s join drugs d on d.id=s.drug_id join symptoms y on y.id=s.symptom_id where ${filter}`,
-  ]);
+  const limit = exporting ? 5000 : f.limit,
+    offset = exporting ? 0 : (f.page - 1) * f.limit;
+  const [items, [n]] =
+    f.group === 'pair' && !exporting
+      ? await Promise.all([
+          sql`with base as (
+            select s.*,d.generic_name,y.meddra_pt from signals s join drugs d on d.id=s.drug_id join symptoms y on y.id=s.symptom_id where ${filter}
+          ), ranked as (
+            select base.*,count(*) over w::int strata,array_agg(base.id) over w stratum_ids,
+              row_number() over (partition by base.drug_id,base.symptom_id
+                order by (base.scope_type='global') desc,base.prr_lower desc nulls last,base.id) rn
+            from base window w as (partition by base.drug_id,base.symptom_id
+              rows between unbounded preceding and unbounded following)
+          ) select * from ranked s where rn=1 order by ${order},s.id limit ${limit} offset ${offset}`,
+          sql`select count(*)::int total from (select distinct s.drug_id,s.symptom_id from signals s
+            join drugs d on d.id=s.drug_id join symptoms y on y.id=s.symptom_id where ${filter}) pairs`,
+        ])
+      : await Promise.all([
+          sql`select s.*,d.generic_name,y.meddra_pt from signals s join drugs d on d.id=s.drug_id join symptoms y on y.id=s.symptom_id
+            where ${filter} order by ${order},s.id limit ${limit} offset ${offset}`,
+          sql`select count(*)::int total from signals s join drugs d on d.id=s.drug_id join symptoms y on y.id=s.symptom_id where ${filter}`,
+        ]);
+  for (const item of items) delete item.rn;
   for (const item of items) delete item.assignee;
   return {
     items,
@@ -168,18 +188,31 @@ export async function drugProfile(
     await sql`select * from drugs where id=${id} or lower(generic_name)=lower(${id}) limit 1`;
   if (!drug) return null;
   const filter = reportFilter(filtersSchema.parse({ simulated: cohort }));
-  const [brands, known_effects, reported, { items: signals }, hints, [n]] =
-    await Promise.all([
-      sql`select * from brands where drug_ids @> array[${drug.id}]::text[] order by country,brand_name`,
-      sql`select k.*,s.meddra_pt from known_effects k join symptoms s on s.id=k.symptom_id where k.drug_id=${drug.id} order by s.meddra_pt,k.source`,
-      sql`select s.meddra_pt,count(*)::int count from report_drugs x join reports r on r.id=x.report_id join report_symptoms y on y.report_id=r.id
+  const [
+    brands,
+    known_effects,
+    reported,
+    { items: signals },
+    hints,
+    [n],
+    [label],
+  ] = await Promise.all([
+    sql`select * from brands where drug_ids @> array[${drug.id}]::text[] order by country,brand_name`,
+    sql`select k.*,s.meddra_pt from known_effects k join symptoms s on s.id=k.symptom_id where k.drug_id=${drug.id} order by s.meddra_pt,k.source`,
+    sql`select s.meddra_pt,count(*)::int count from report_drugs x join reports r on r.id=x.report_id join report_symptoms y on y.report_id=r.id
       join symptoms s on s.id=y.symptom_id where x.drug_id=${drug.id} and ${filter} group by s.meddra_pt order by count desc`,
-      signalList(
-        signalQuery.parse({ drug: drug.id, simulated: cohort, limit: 20 }),
-      ),
-      interactions(drug.id, cohort),
-      sql`select count(*)::int count from report_drugs x join reports r on r.id=x.report_id where x.drug_id=${drug.id} and ${filter}`,
-    ]);
+    signalList(
+      signalQuery.parse({
+        drug: drug.id,
+        simulated: cohort,
+        limit: 20,
+        group: 'pair',
+      }),
+    ),
+    interactions(drug.id, cohort),
+    sql`select count(*)::int count from report_drugs x join reports r on r.id=x.report_id where x.drug_id=${drug.id} and ${filter}`,
+    sql`select status,set_id,title,matched,fetched_at from label_cache where drug_id=${drug.id}`,
+  ]);
   return {
     drug,
     brands,
@@ -188,5 +221,6 @@ export async function drugProfile(
     signals,
     interactions: hints,
     report_count: n.count,
+    label: label ?? null,
   };
 }

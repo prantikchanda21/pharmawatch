@@ -150,6 +150,10 @@ check(
   `${before} → ${after.data.kpis?.reports}`,
 );
 
+const live = await call('GET', '/api/live');
+check('real-time feed shows the new report', live.data.submitted >= 1 && live.data.latest?.length >= 1, `revision ${live.data.revision}`);
+const grouped = await call('GET', '/api/signals?group=pair&limit=5');
+check('signals grouped by drug–symptom pair', grouped.res.ok && grouped.data.total < signals.data.total, `${grouped.data.total} pairs`);
 const anon = await call('GET', '/api/export/signals.csv');
 check('anonymous export blocked', anon.res.status === 401);
 if (password) {
@@ -183,6 +187,8 @@ if (password) {
   check('review signal', review.res.ok, JSON.stringify(review.data));
   const quality = await call('GET', '/api/admin/quality', null, h);
   check('admin quality', quality.res.ok);
+  const labels = await call('POST', '/api/admin/labels', {}, h);
+  check('FDA label refresh runs', labels.res.ok, `${labels.data.found}/${labels.data.checked} labels found${labels.data.errors ? ', ' + labels.data.errors + ' unreachable' : ''}`);
   const recompute = await call('POST', '/api/admin/recompute', {}, h);
   check(
     'full recompute',

@@ -67,6 +67,7 @@ PharmaWatch/
   db/002_analytics.sql
   db/003_import.sql
   db/004_cache.sql
+  db/005_label_cache.sql
   db/schema.ts
   drizzle.config.ts
   eslint.config.mjs
@@ -84,6 +85,7 @@ PharmaWatch/
   lib/handlers/logout.ts
   lib/handlers/reports.ts
   lib/ids.ts
+  lib/labels.ts
   lib/live.ts
   lib/llm.ts
   lib/normalize.ts
@@ -131,6 +133,7 @@ PharmaWatch/
   scripts/smoke.mjs
   tailwind.config.ts
   tests/e2e/report.spec.ts
+  tests/labels.test.ts
   tests/llm.test.ts
   tests/safety.test.ts
   tests/stats.test.ts

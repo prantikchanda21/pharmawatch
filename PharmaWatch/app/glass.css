@@ -90,6 +90,19 @@ html.glass body::after {
     linear-gradient(180deg, rgba(1, 22, 16, 0.28), rgba(1, 22, 16, 0.38));
 }
 
+/* The header is sticky: keep scrolled-to headings and focused fields clear of it. */
+html.glass {
+  scroll-padding-top: 96px;
+}
+html.glass :is(h1, h2, [tabindex='-1']) {
+  scroll-margin-top: 96px;
+}
+html.glass .pw-nodata {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--g-edge-strong);
+  color: var(--g-soft);
+}
+
 /* ---------- Typography ---------- */
 html.glass :is(h1, h2, h3, h4) {
   font-family: var(--g-sans);
@@ -424,6 +437,95 @@ html.glass .pw-progress {
 }
 html.glass .pw-progress i {
   background: var(--g-mint-strong);
+}
+
+/* ---------- Real-time ---------- */
+html.glass .pw-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(166, 243, 212, 0.12);
+  border: 1px solid rgba(166, 243, 212, 0.35);
+  color: var(--g-text);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+html.glass .pw-live small {
+  color: var(--g-soft);
+  font-weight: 500;
+}
+html.glass .pw-live i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--g-mint-strong);
+  box-shadow: 0 0 0 0 rgba(126, 232, 193, 0.7);
+  animation: pw-pulse 1.8s infinite;
+}
+html.glass .pw-live.off i {
+  background: var(--g-amber);
+  animation: none;
+}
+@keyframes pw-pulse {
+  70% {
+    box-shadow: 0 0 0 10px rgba(126, 232, 193, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(126, 232, 193, 0);
+  }
+}
+html.glass .pw-feed {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+}
+html.glass .pw-feed li {
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  gap: 14px;
+  align-items: baseline;
+  padding: 10px 8px;
+  border-top: 1px solid var(--g-edge);
+  border-radius: 8px;
+  transition: background 1.2s;
+}
+html.glass .pw-feed li:first-child {
+  border-top: 0;
+}
+html.glass .pw-feed li.fresh {
+  background: rgba(166, 243, 212, 0.16);
+  transition: none;
+}
+html.glass .pw-feed-time {
+  color: var(--g-mint);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+}
+html.glass .pw-feed-meta {
+  color: var(--g-soft);
+  font-size: 0.85rem;
+  text-align: right;
+}
+html.glass .pw-feed-meta em {
+  font-style: normal;
+  color: var(--g-faint);
+}
+@media (max-width: 720px) {
+  html.glass .pw-feed li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  html.glass .pw-feed-meta {
+    text-align: left;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.glass .pw-live i {
+    animation: none;
+  }
 }
 
 /* ---------- Data display ---------- */

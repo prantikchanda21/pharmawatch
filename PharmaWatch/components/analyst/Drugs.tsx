@@ -53,8 +53,8 @@ function EffectsTable({ rows }: { rows: DiffRow[] }) {
             <tr key={r.meddra_pt + i}>
               <td>{r.meddra_pt}</td>
               <td>{number(r.count, 0)}</td>
-              <td>{r.source || 'Unlisted in snapshot'}</td>
-              <td>{r.frequency_text || 'Unavailable'}</td>
+              <td>{r.source || 'Not in loaded references'}</td>
+              <td>{r.frequency_text || '—'}</td>
             </tr>
           ))}
         </tbody>
@@ -75,7 +75,7 @@ export function DrugProfile({ slug }: { slug: string }) {
   const diff = useApi<Diff>(
     cohort ? '/api/compare?drug=' + base + '&simulated=' + cohort : null,
   );
-  const [live, setLive] = useState(false);
+  const [live, setLive] = useState(true);
   const fda = useApi<{
     results: { term: string; count: number }[];
     source: string;
@@ -204,7 +204,7 @@ export function DrugProfile({ slug }: { slug: string }) {
             </section>
             <section className="pw-card">
               <div className="pw-cardhead">
-                <h2>Live FAERS lookup</h2>
+                <h2>Live FAERS · US FDA reports</h2>
                 <button
                   onClick={() => {
                     setLive(true);
@@ -229,7 +229,9 @@ export function DrugProfile({ slug }: { slug: string }) {
                     ))}
                   </div>
                   <p className="pw-help">
-                    openFDA · {String(fda.data.as_of ?? '').slice(0, 10)}
+                    Top reactions in real FDA adverse event reports, fetched
+                    live from openFDA · data updated{' '}
+                    {String(fda.data.as_of ?? '').slice(0, 10) || 'recently'}
                   </p>
                 </>
               ) : (
@@ -247,6 +249,34 @@ export function DrugProfile({ slug }: { slug: string }) {
             <div className="pw-cardhead">
               <h2>Reference records</h2>
             </div>
+            {v.label?.status === 'found' && (
+              <p className="pw-help">
+                Includes {number(v.label.matched, 0)} terms found in the current
+                FDA label{v.label.title ? ' (' + v.label.title + ')' : ''},
+                checked {String(v.label.fetched_at).slice(0, 10)}
+                {v.label.set_id && (
+                  <>
+                    {' · '}
+                    <a
+                      href={
+                        'https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=' +
+                        v.label.set_id
+                      }
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      View on DailyMed
+                    </a>
+                  </>
+                )}
+              </p>
+            )}
+            {v.label?.status === 'not_found' && (
+              <p className="pw-help">
+                No US FDA label exists for this ingredient, so only the bundled
+                references are shown.
+              </p>
+            )}
             {v.known_effects.length ? (
               <div className="pw-scroll" style={{ maxHeight: 360 }}>
                 <table className="pw-table">
@@ -265,10 +295,12 @@ export function DrugProfile({ slug }: { slug: string }) {
                         <td>
                           {k.url && /^https?:\/\//.test(k.url) ? (
                             <a href={k.url} target="_blank" rel="noreferrer">
-                              {k.source}
+                              {k.source === 'label' ? 'FDA label' : 'SIDER'}
                             </a>
+                          ) : k.source === 'label' ? (
+                            'FDA label'
                           ) : (
-                            k.source
+                            'SIDER'
                           )}
                         </td>
                         <td>
@@ -278,7 +310,7 @@ export function DrugProfile({ slug }: { slug: string }) {
                                 '–' +
                                 number(100 * k.frequency_high) +
                                 '%'
-                              : 'Unavailable')}
+                              : '—')}
                         </td>
                         <td>{display(k.label_section)}</td>
                       </tr>
@@ -421,7 +453,7 @@ function ComparisonCard({
       '/api/drugs/' + encodeURIComponent(d.id) + '?simulated=' + cohort,
     ),
     signals = useApi<{ total: number }>(
-      '/api/signals?drug=' +
+      '/api/signals?group=pair&drug=' +
         encodeURIComponent(d.id) +
         '&limit=1&simulated=' +
         cohort,
@@ -442,7 +474,7 @@ function ComparisonCard({
           {number(p.data?.report_count, 0)} reports
         </span>
         <span className="pw-pill">
-          {number(signals.data?.total, 0)} active signals
+          {number(signals.data?.total, 0)} flagged reactions
         </span>
       </div>
       <Problem {...diff} />

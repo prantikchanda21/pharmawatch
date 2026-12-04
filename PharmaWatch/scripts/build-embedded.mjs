@@ -10,6 +10,7 @@ import { PGlite } from '@electric-sql/pglite';
 import { pg_trgm } from '@electric-sql/pglite/contrib/pg_trgm';
 import { PGLiteSocketServer } from '@electric-sql/pglite-socket';
 import { migrate, seed, seedDigest } from '../lib/bootstrap.ts';
+import { ensureLabel } from '../lib/labels.ts';
 
 const outDir = path.join(process.cwd(), 'data', 'embedded');
 const snapshot = path.join(outDir, 'pglite.tar.gz');
@@ -62,6 +63,30 @@ const sql = postgres({
 try {
   await migrate(sql);
   await seed(sql);
+  // Real FDA label coverage for every ingredient, when openFDA is reachable.
+  let labels = 'skipped (openFDA unreachable)';
+  const probe = await fetch('https://api.fda.gov/drug/label.json?limit=1', {
+    signal: AbortSignal.timeout(5000),
+  }).then(
+    (r) => r.ok,
+    () => false,
+  );
+  if (probe && process.env.PW_SKIP_LABELS !== '1') {
+    const ids = (await sql`select id from drugs order by id`).map((x) => x.id);
+    let found = 0,
+      terms = 0;
+    for (let i = 0; i < ids.length; i += 4) {
+      const done = await Promise.all(
+        ids.slice(i, i + 4).map((id) => ensureLabel(id, { force: true, sql })),
+      );
+      for (const r of done)
+        if (r.status === 'found') {
+          found++;
+          terms += r.matched;
+        }
+    }
+    labels = `${found}/${ids.length} FDA labels, ${terms} terms`;
+  }
   const [{ reports }] = await sql`select count(*)::int as reports from reports`;
   await sql`vacuum analyze`;
   await sql.end();
@@ -79,7 +104,7 @@ try {
   );
   console.log(
     `Embedded database snapshot built: ${reports} reports, ` +
-      `${(blob.size / 1e6).toFixed(1)} MB, ${Date.now() - started} ms`,
+      `${(blob.size / 1e6).toFixed(1)} MB, labels: ${labels}, ${Date.now() - started} ms`,
   );
 } finally {
   await db.close().catch(() => {});

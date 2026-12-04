@@ -81,7 +81,7 @@ const cachedTrends = unstable_cache(
       join report_symptoms rs on rs.report_id=r.id join symptoms y on y.id=rs.symptom_id
       left join signals s on s.drug_id=d.id and s.symptom_id=y.id and s.scope_type='global' and s.cohort=${f.simulated}
       where ${filter} group by d.generic_name,y.meddra_pt order by count desc limit 80`,
-        sql`select count(*)::int n from signals s where s.cohort=${f.simulated} and ${flagged} and s.status<>'dismissed'
+        sql`select count(distinct (s.drug_id,s.symptom_id))::int n from signals s where s.cohort=${f.simulated} and ${flagged} and s.status<>'dismissed'
       ${f.drug ? sql`and s.drug_id=${f.drug}` : sql``} ${f.symptom ? sql`and s.symptom_id=${f.symptom.toLowerCase()}` : sql``}
       ${f.state ? sql`and s.scope_type='region' and s.scope_value=${f.state}` : sql``}
       ${f.age_group ? sql`and s.scope_type='age_group' and s.scope_value=${f.age_group}` : sql``}
@@ -161,7 +161,7 @@ export async function comparison(
 ) {
   const filter = reportFilter(filtersSchema.parse({ simulated: cohort }));
   const diff =
-    await sql`with known as (select symptom_id,string_agg(distinct source, ', ' order by source) source,
+    await sql`with known as (select symptom_id,string_agg(distinct case when source='label' then 'FDA label'||coalesce(' · '||upper(left(label_section,1))||lower(replace(substr(label_section,2),'_',' ')),'') else 'SIDER' end, ', ') source,
     string_agg(distinct nullif(frequency_text,''), ', ') frequency_text from known_effects where drug_id=${id} group by symptom_id),
     observed as (select x.symptom_id,count(*)::int count from report_drugs d join reports r on d.report_id=r.id
     join report_symptoms x on x.report_id=r.id where d.drug_id=${id} and ${filter} group by x.symptom_id)

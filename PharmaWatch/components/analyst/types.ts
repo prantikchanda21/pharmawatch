@@ -1,6 +1,8 @@
 export type Count = { name: string; count: number };
 export type Point = { date: string; count: number };
 export type Signal = {
+  strata?: number;
+  stratum_ids?: string[];
   id: string;
   drug_id: string;
   generic_name: string;
@@ -120,6 +122,13 @@ export type Profile = {
   signals: Signal[];
   interactions: Interaction[];
   report_count: number;
+  label: {
+    status: 'found' | 'not_found' | 'error';
+    set_id: string | null;
+    title: string | null;
+    matched: number;
+    fetched_at: string;
+  } | null;
 };
 export type Detail = {
   signal: Signal;

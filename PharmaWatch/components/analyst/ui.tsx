@@ -15,7 +15,9 @@ export function useApi<T>(url: string | null, revision = 0) {
   useEffect(() => {
     if (!url) return;
     const controller = new AbortController();
-    setResult(undefined);
+    // A new URL shows a loading state; a live refresh of the same URL keeps
+    // the current data on screen until the new data arrives.
+    setResult((old) => (old?.url === url ? old : undefined));
     fetch(url, { signal: controller.signal, cache: 'no-store' })
       .then(async (r) => {
         const data = await r.json();
@@ -34,14 +36,104 @@ export function useApi<T>(url: string | null, revision = 0) {
       });
     return () => controller.abort();
   }, [url, revision, retry]);
-  const current =
-    result?.url === url && result?.revision === revision ? result : undefined;
+  const current = result?.url === url ? result : undefined;
   return {
     data: current?.value,
     error: current?.error,
     loading: !!url && !current,
     retry: () => setRetry((n) => n + 1),
   };
+}
+
+export type LiveFeed = {
+  revision: string;
+  reports: number;
+  submitted: number;
+  last_24h: number;
+  labels: number;
+  server_time: string;
+  latest: {
+    id: string;
+    created_at: string;
+    state: string | null;
+    severity: string;
+    simulated: boolean;
+    drugs: string[] | null;
+    symptoms: string[] | null;
+  }[];
+};
+/**
+ * Poll the change feed every few seconds while the tab is visible. `tick`
+ * increments whenever the data changes, for use as a useApi revision.
+ */
+export function useLive(simulated = 'include', everyMs = 5000) {
+  const [feed, setFeed] = useState<LiveFeed>();
+  const [tick, setTick] = useState(0);
+  const [seenAt, setSeenAt] = useState<number>();
+  const [online, setOnline] = useState(true);
+  useEffect(() => {
+    let last: string | undefined;
+    let stop = false;
+    async function poll() {
+      if (document.hidden) return;
+      try {
+        const r = await fetch('/api/live?simulated=' + simulated, {
+          cache: 'no-store',
+        });
+        if (!r.ok) throw new Error();
+        const data = (await r.json()) as LiveFeed;
+        if (stop) return;
+        setFeed(data);
+        setOnline(true);
+        setSeenAt(Date.now());
+        if (last !== undefined && data.revision !== last) setTick((n) => n + 1);
+        last = data.revision;
+      } catch {
+        if (!stop) setOnline(false);
+      }
+    }
+    void poll();
+    const timer = setInterval(poll, everyMs);
+    const wake = () => !document.hidden && void poll();
+    document.addEventListener('visibilitychange', wake);
+    return () => {
+      stop = true;
+      clearInterval(timer);
+      document.removeEventListener('visibilitychange', wake);
+    };
+  }, [simulated, everyMs]);
+  return { feed, tick, seenAt, online };
+}
+
+export function ago(iso: string, now = Date.now()) {
+  const s = Math.max(0, Math.round((now - new Date(iso).getTime()) / 1000));
+  if (s < 60) return s + 's ago';
+  if (s < 3600) return Math.round(s / 60) + ' min ago';
+  if (s < 86400) return Math.round(s / 3600) + ' h ago';
+  return Math.round(s / 86400) + ' d ago';
+}
+
+export function LiveBadge({
+  online,
+  seenAt,
+}: {
+  online: boolean;
+  seenAt?: number;
+}) {
+  const [, force] = useState(0);
+  useEffect(() => {
+    const t = setInterval(() => force((n) => n + 1), 1000);
+    return () => clearInterval(t);
+  }, []);
+  return (
+    <span className={'pw-live' + (online ? '' : ' off')} role="status">
+      <i aria-hidden />
+      {online ? 'Live' : 'Reconnecting'}
+      {seenAt && online && (
+        <small> · updated {ago(new Date(seenAt).toISOString())}</small>
+      )}
+    </span>
+  );
 }
 
 export function Problem({

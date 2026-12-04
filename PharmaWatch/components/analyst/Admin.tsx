@@ -1,7 +1,13 @@
 'use client';
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
-import { Download, FileJson, RefreshCw, LockKeyhole } from 'lucide-react';
+import {
+  Download,
+  FileJson,
+  RefreshCw,
+  LockKeyhole,
+  ShieldCheck,
+} from 'lucide-react';
 import { StatusForm } from './Evidence';
 import { SearchDrug } from './charts';
 import {
@@ -59,7 +65,7 @@ export function Admin() {
   );
   const list = useApi<{ items: Signal[]; total: number }>(
     auth === 'open'
-      ? '/api/signals?limit=15&page=' + page + '&status=' + status
+      ? '/api/signals?group=pair&limit=15&page=' + page + '&status=' + status
       : null,
     revision,
   );
@@ -194,6 +200,31 @@ export function Admin() {
                 <RefreshCw size={15} />
                 {busy ? 'Working…' : 'Regenerate signals'}
               </button>
+              <button
+                disabled={busy}
+                onClick={() =>
+                  action('/api/admin/labels', {}, (d) => {
+                    setMsg(
+                      'FDA labels checked for ' +
+                        number(d.checked, 0) +
+                        ' ingredients: ' +
+                        number(d.found, 0) +
+                        ' labels found, ' +
+                        number(d.terms, 0) +
+                        ' labelled terms matched' +
+                        (d.errors
+                          ? ', ' +
+                            number(d.errors, 0) +
+                            ' could not be reached.'
+                          : '.'),
+                    );
+                    setRevision((r) => r + 1);
+                  })
+                }
+              >
+                <ShieldCheck size={15} />
+                Refresh FDA labels
+              </button>
               <a className="pw-action" href="/api/export/signals.csv" download>
                 <Download size={16} /> CSV
               </a>
@@ -249,14 +280,16 @@ export function Admin() {
                           onChange={(e) =>
                             setSelected(
                               e.target.checked
-                                ? (list.data?.items.map((s) => s.id) ?? [])
+                                ? (list.data?.items.flatMap(
+                                    (s) => s.stratum_ids ?? [s.id],
+                                  ) ?? [])
                                 : [],
                             )
                           }
                         />
                       </th>
                       <th>Drug · symptom</th>
-                      <th>Scope</th>
+                      <th>Population</th>
                       <th>Reports</th>
                       <th>Novelty</th>
                     </tr>
@@ -276,13 +309,14 @@ export function Admin() {
                               s.scope_value
                             }
                             checked={selected.includes(s.id)}
-                            onChange={(e) =>
+                            onChange={(e) => {
+                              const ids = s.stratum_ids ?? [s.id];
                               setSelected((old) =>
                                 e.target.checked
-                                  ? [...old, s.id]
-                                  : old.filter((x) => x !== s.id),
-                              )
-                            }
+                                  ? [...new Set([...old, ...ids])]
+                                  : old.filter((x) => !ids.includes(x)),
+                              );
+                            }}
                           />
                         </td>
                         <td>
@@ -290,7 +324,18 @@ export function Admin() {
                             {s.generic_name} · {s.meddra_pt}
                           </Link>
                         </td>
-                        <td>{s.scope_value}</td>
+                        <td>
+                          {s.scope_type === 'global'
+                            ? 'All reports'
+                            : s.scope_value}
+                          {(s.strata ?? 1) > 1 && (
+                            <span className="pw-help">
+                              {' '}
+                              · +{(s.strata ?? 1) - 1} subgroup
+                              {(s.strata ?? 1) > 2 ? 's' : ''}
+                            </span>
+                          )}
+                        </td>
                         <td>{number(s.n_reports, 0)}</td>
                         <td>
                           <Badge value={s.novelty} />
@@ -325,7 +370,10 @@ export function Admin() {
               </button>
             </div>
             <details style={{ marginTop: 16 }}>
-              <summary>Bulk review · {selected.length} selected</summary>
+              <summary>
+                Bulk review · {selected.length} signal
+                {selected.length === 1 ? '' : 's'} selected (subgroups included)
+              </summary>
               <StatusForm
                 ids={selected}
                 bulk

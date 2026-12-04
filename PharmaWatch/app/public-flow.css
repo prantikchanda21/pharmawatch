@@ -111,6 +111,7 @@
 .pw-option,
 .pw-listed,
 .pw-unlisted,
+.pw-nodata,
 .pw-iconbtn {
   display: inline-flex;
   align-items: center;
@@ -594,6 +595,7 @@
 .pw-demo-pill,
 .pw-listed,
 .pw-unlisted,
+.pw-nodata,
 .pw-option {
   border-radius: 2rem;
   padding: 0.3rem 0.65rem;
@@ -850,7 +852,8 @@
     gap: 0.4rem;
   }
   .pw-feedback .pw-listed,
-  .pw-feedback .pw-unlisted {
+  .pw-feedback .pw-unlisted,
+  .pw-feedback .pw-nodata {
     font-size: 0.72rem;
   }
   .pw-picker li {

@@ -97,9 +97,26 @@ export default function Landing() {
       window.removeEventListener('storage', sync);
     };
   }, []);
+  // Real time: re-read totals whenever the database changes.
+  const [refresh, setRefresh] = useState(0);
+  useEffect(() => {
+    let last: string | undefined;
+    const poll = async () => {
+      if (document.hidden) return;
+      const r = await fetch('/api/live', { cache: 'no-store' }).catch(
+        () => null,
+      );
+      if (!r?.ok) return;
+      const { revision } = (await r.json()) as { revision: string };
+      if (last !== undefined && revision !== last) setRefresh((n) => n + 1);
+      last = revision;
+    };
+    void poll();
+    const t = setInterval(poll, 8000);
+    return () => clearInterval(t);
+  }, []);
   useEffect(() => {
     const controller = new AbortController();
-    setResult(null);
     setFailure(false);
     fetch(
       '/api/trends?granularity=week&simulated=' +
@@ -115,7 +132,8 @@ export default function Landing() {
         if (!controller.signal.aborted) setFailure(true);
       });
     return () => controller.abort();
-  }, [demo, retry]);
+  }, [demo, retry, refresh]);
+  useEffect(() => setResult(null), [demo]);
   function toggle() {
     localStorage.setItem('pharma-demo', demo ? '0' : '1');
     window.dispatchEvent(new Event('pharma-demo-change'));
