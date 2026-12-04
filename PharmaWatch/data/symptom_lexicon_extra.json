@@ -1,0 +1,465 @@
+{
+  "_about": "Curated patient-language aliases added in v1.1: lay English, Indian English, romanised Hindi (Hinglish) spelling variants and Devanagari. Merged into symptom_synonyms.json by pipeline/expand_lexicon.py. Editorial mapping for the demo; not a licensed MedDRA LLT list.",
+  "abdominal distension": [
+    "stomach bloating",
+    "tummy bloated",
+    "pet fulna",
+    "pet phula hua",
+    "pet bhaari",
+    "gas se pet phoolna",
+    "पेट फूला हुआ"
+  ],
+  "abdominal pain": [
+    "stomach pain",
+    "tummy hurts",
+    "stomach hurts",
+    "pain in abdomen",
+    "stomach cramps",
+    "pet me dard",
+    "pet mai dard",
+    "pait dard",
+    "pet dukhna",
+    "pet mein marod",
+    "पेट में दर्द"
+  ],
+  "alopecia": [
+    "hair fall",
+    "losing hair",
+    "hair thinning",
+    "baal girna",
+    "bal jhad rahe",
+    "baal jhad rahe hain",
+    "बाल गिरना"
+  ],
+  "anaphylactic reaction": [
+    "severe allergic reaction",
+    "throat closing",
+    "throat swelling up",
+    "face and throat swelling",
+    "गंभीर एलर्जी"
+  ],
+  "anxiety": [
+    "nervousness",
+    "feeling restless",
+    "panicky",
+    "ghabrahat hona",
+    "bechain lagna",
+    "dar lagna",
+    "बेचैनी"
+  ],
+  "arthralgia": [
+    "joints hurt",
+    "joint ache",
+    "knee pain",
+    "jodo me dard",
+    "jodon ka dard",
+    "ghutno mein dard",
+    "घुटनों में दर्द"
+  ],
+  "asthenia": [
+    "weak body",
+    "no strength",
+    "loss of strength",
+    "kamzor lagna",
+    "kamjori lagna",
+    "sharir mein kamzori",
+    "शरीर में कमजोरी"
+  ],
+  "chest pain": [
+    "chest tightness",
+    "tight chest",
+    "chest discomfort",
+    "seene me dard",
+    "chaati mein dard",
+    "chhati mein dard",
+    "छाती में दर्द"
+  ],
+  "chills": [
+    "shivers",
+    "feeling cold and shaky",
+    "kapkapi",
+    "kanpkanpi",
+    "thand lagna",
+    "sardi lagkar kaanpna",
+    "ठंड लगना"
+  ],
+  "confusional state": [
+    "not thinking clearly",
+    "foggy mind",
+    "brain fog",
+    "kuch samajh nahi aana",
+    "dimag kaam nahi kar raha",
+    "उलझन"
+  ],
+  "constipation": [
+    "no bowel movement",
+    "not able to pass motion",
+    "motion nahi hua",
+    "pet saaf nahi hona",
+    "qabz",
+    "kabziyat",
+    "पेट साफ नहीं होना"
+  ],
+  "cough": [
+    "coughing a lot",
+    "wet cough",
+    "khasi",
+    "khansi aana",
+    "sukhi khansi",
+    "khaasi",
+    "खाँसी"
+  ],
+  "decreased appetite": [
+    "not hungry",
+    "dont feel like eating",
+    "bhookh nahi lagna",
+    "bhuk nahi lagti",
+    "khana accha nahi lagta",
+    "भूख नहीं लगना"
+  ],
+  "diarrhoea": [
+    "loose motions",
+    "running stomach",
+    "upset stomach with loose stools",
+    "dast lagna",
+    "pet kharab",
+    "patli potty",
+    "बार बार दस्त"
+  ],
+  "dizziness": [
+    "spinning head",
+    "room spinning",
+    "head spinning",
+    "chakkar aaye",
+    "chakar aana",
+    "sir ghoomna",
+    "sar chakrana",
+    "सिर घूमना"
+  ],
+  "dry mouth": [
+    "mouth feels dry",
+    "parched mouth",
+    "throat dry",
+    "gala sukhna",
+    "muh sookhna",
+    "गला सूखना"
+  ],
+  "dysgeusia": [
+    "bad taste in mouth",
+    "bitter taste",
+    "taste changed",
+    "muh ka swad kharab",
+    "munh kadwa",
+    "मुंह कड़वा"
+  ],
+  "dyspepsia": [
+    "acidity",
+    "heartburn",
+    "acid reflux",
+    "khatte dakar",
+    "seene mein jalan",
+    "pet mein jalan",
+    "एसिडिटी"
+  ],
+  "dysphagia": [
+    "food getting stuck",
+    "painful swallowing",
+    "nigalne me taklif",
+    "nigalne mein dard",
+    "खाना निगलने में दिक्कत"
+  ],
+  "dyspnoea": [
+    "breathing problem",
+    "trouble breathing",
+    "breathless",
+    "saans phulna",
+    "saans lene me taklif",
+    "saas phoolna",
+    "सांस लेने में दिक्कत"
+  ],
+  "epistaxis": [
+    "bleeding nose",
+    "nose bleeding",
+    "naak se khoon aana",
+    "nakseer",
+    "नकसीर"
+  ],
+  "fatigue": [
+    "feeling tired",
+    "lethargy",
+    "low energy",
+    "always tired",
+    "thakawat",
+    "thaka hua lagna",
+    "thakaan rehna",
+    "थकावट"
+  ],
+  "flatulence": [
+    "farting a lot",
+    "lots of gas",
+    "gas problem",
+    "pet mein gas",
+    "gas banna",
+    "गैस"
+  ],
+  "gastrointestinal haemorrhage": [
+    "bleeding in stomach",
+    "internal bleeding in gut",
+    "stomach bleeding",
+    "pet mein khoon behna",
+    "पेट में रक्तस्राव"
+  ],
+  "haematemesis": [
+    "throwing up blood",
+    "blood while vomiting",
+    "ulti mein khoon",
+    "khoon wali ulti",
+    "उल्टी में खून"
+  ],
+  "headache": [
+    "head ache",
+    "head is paining",
+    "migraine like pain",
+    "sir me dard",
+    "sar mein dard",
+    "sir dukhna",
+    "sar dukhna",
+    "सिर में दर्द"
+  ],
+  "hyperhidrosis": [
+    "sweating too much",
+    "night sweats",
+    "pasina bahut",
+    "bahut paseena aana",
+    "pasina aana",
+    "पसीना आना"
+  ],
+  "hypoaesthesia": [
+    "loss of sensation",
+    "cannot feel fingers",
+    "numb feet",
+    "sunn hona",
+    "haath sunn",
+    "pair sunn hona",
+    "सुन्न होना"
+  ],
+  "insomnia": [
+    "sleep problem",
+    "no sleep at night",
+    "awake all night",
+    "neend na aana",
+    "neend nahi aati",
+    "raat ko neend nahi",
+    "नींद न आना"
+  ],
+  "jaundice": [
+    "skin turned yellow",
+    "yellow skin",
+    "piliya",
+    "peeliya",
+    "aankhein peeli",
+    "पीलिया"
+  ],
+  "lactic acidosis": [
+    "high lactate",
+    "lactic acid build up",
+    "लैक्टिक एसिडोसिस"
+  ],
+  "melaena": [
+    "black stool",
+    "black stools",
+    "dark tarry stool",
+    "kaala mal",
+    "kali potty",
+    "काला मल"
+  ],
+  "muscle spasms": [
+    "muscle twitching",
+    "cramps in legs",
+    "calf cramps",
+    "nas chadhna",
+    "pair mein ainthan",
+    "नस चढ़ना"
+  ],
+  "myalgia": [
+    "body ache",
+    "body pain",
+    "muscles hurt",
+    "badan dard",
+    "sharir mein dard",
+    "body mein dard",
+    "बदन दर्द"
+  ],
+  "myopathy": [
+    "muscle damage",
+    "muscle weakness disease",
+    "मांसपेशी रोग"
+  ],
+  "nausea": [
+    "feeling sick",
+    "queasy",
+    "want to vomit",
+    "ji michlana",
+    "jee machalna",
+    "ulti jaisa lagna",
+    "matli",
+    "मिचली"
+  ],
+  "nightmare": [
+    "disturbing dreams",
+    "bad dream",
+    "darawne sapne",
+    "bura sapna",
+    "डरावने सपने"
+  ],
+  "oedema peripheral": [
+    "swollen legs",
+    "leg swelling",
+    "puffy feet",
+    "pair suje hue",
+    "pairo me sujan",
+    "pair mein sujan",
+    "पैर में सूजन"
+  ],
+  "oral ulceration": [
+    "mouth sores",
+    "ulcer in mouth",
+    "canker sores",
+    "muh me chhale",
+    "munh mein chhale",
+    "मुंह में छाले"
+  ],
+  "pain": [
+    "aches",
+    "hurting",
+    "dard hona",
+    "dukhna",
+    "दर्द होना"
+  ],
+  "palpitations": [
+    "heart racing",
+    "fast heartbeat",
+    "irregular heartbeat",
+    "dil ki dhadkan tez",
+    "dhadkan badhna",
+    "दिल की धड़कन तेज"
+  ],
+  "paraesthesia": [
+    "pricking sensation",
+    "needles in hands",
+    "jhunjhunahat",
+    "haath mein jhunjhuni",
+    "chunchunahat",
+    "झनझनाहट"
+  ],
+  "photosensitivity reaction": [
+    "sunburn easily",
+    "skin burns in sun",
+    "rash after sun exposure",
+    "dhoop mein jalan",
+    "धूप से एलर्जी"
+  ],
+  "pruritus": [
+    "itchiness",
+    "scratching all the time",
+    "itchy body",
+    "kharish",
+    "khujlee",
+    "badan mein khujli",
+    "खारिश"
+  ],
+  "pyrexia": [
+    "high fever",
+    "mild fever",
+    "body hot",
+    "bukhar aana",
+    "taap",
+    "halka bukhar",
+    "ज्वर"
+  ],
+  "rash": [
+    "skin rash after tablet",
+    "red patches",
+    "spots on skin",
+    "daane nikalna",
+    "chakatte",
+    "skin pe daane",
+    "दाने निकलना"
+  ],
+  "somnolence": [
+    "sleepiness",
+    "feeling sleepy",
+    "dozing off",
+    "neend aati rehti",
+    "sust lagna",
+    "उनींदापन"
+  ],
+  "syncope": [
+    "blacked out",
+    "lost consciousness",
+    "collapsed",
+    "behoshi",
+    "behosh hona",
+    "gir gaya behosh",
+    "बेहोशी"
+  ],
+  "tendon rupture": [
+    "tendon tear",
+    "achilles tendon tear",
+    "snapped tendon",
+    "नस फटना"
+  ],
+  "tinnitus": [
+    "ringing ears",
+    "noise in ears",
+    "kaan bajna",
+    "kaan me awaaz",
+    "कान बजना"
+  ],
+  "tremor": [
+    "shaking",
+    "trembling hands",
+    "haath kaampna",
+    "haath kanpna",
+    "kampan",
+    "कंपन"
+  ],
+  "urticaria": [
+    "hive",
+    "welts on skin",
+    "pitti nikalna",
+    "sharir pe chakatte",
+    "पित्ती निकलना"
+  ],
+  "vision blurred": [
+    "cannot see clearly",
+    "hazy vision",
+    "dhundla dikhna",
+    "dhundhla dikhai dena",
+    "aankh se saaf nahi dikhna",
+    "धुंधला दिखाई देना"
+  ],
+  "vomiting": [
+    "puking",
+    "puked",
+    "vomitting",
+    "ulti aana",
+    "ultiyan",
+    "ulti hona",
+    "उल्टियां"
+  ],
+  "weight decreased": [
+    "losing weight",
+    "weight dropped",
+    "vajan kam",
+    "wajan ghat gaya",
+    "वजन कम होना"
+  ],
+  "weight increased": [
+    "putting on weight",
+    "weight went up",
+    "vajan badhna",
+    "wajan badh gaya",
+    "मोटापा बढ़ना"
+  ]
+}

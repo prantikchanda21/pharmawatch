@@ -1,0 +1,13 @@
+.next/
+node_modules/
+.env
+.env.local
+.vercel/
+pipeline/cache/
+.venv/
+__pycache__/
+*.tsbuildinfo
+test-results/
+playwright-report/
+# Rebuilt by `npm run build` (prebuild)
+data/embedded/

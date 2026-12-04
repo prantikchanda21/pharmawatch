@@ -1,0 +1,94 @@
+{
+  "name": "symptom-normalizer",
+  "version": "1.1",
+  "seed": 1729,
+  "top1": 0.6847457627118644,
+  "top3": 0.8101694915254237,
+  "n": 295,
+  "n_held_out_aliases": 159,
+  "baseline_same_split": {
+    "top1": 0.6677966101694915,
+    "top3": 0.8101694915254237,
+    "config": "char 2-4, no augmentation (v1.0 model)"
+  },
+  "noisy_held_out": {
+    "n": 430,
+    "top1": 0.6813953488372093,
+    "top3": 0.8209302325581396,
+    "baseline_top1": 0.6651162790697674,
+    "baseline_top3": 0.8255813953488372,
+    "description": "Same held-out aliases with deletion, transposition, doubling and transliteration noise."
+  },
+  "selected_config": {
+    "ngram": [
+      1,
+      4
+    ],
+    "sublinear_tf": false,
+    "noise_variants_per_alias": 0
+  },
+  "cv_top": [
+    {
+      "score": 0.8279,
+      "ngram": [
+        1,
+        4
+      ],
+      "sublinear_tf": false,
+      "augment": 0
+    },
+    {
+      "score": 0.8263,
+      "ngram": [
+        1,
+        4
+      ],
+      "sublinear_tf": true,
+      "augment": 0
+    },
+    {
+      "score": 0.8245,
+      "ngram": [
+        1,
+        4
+      ],
+      "sublinear_tf": false,
+      "augment": 8
+    },
+    {
+      "score": 0.8238,
+      "ngram": [
+        1,
+        4
+      ],
+      "sublinear_tf": true,
+      "augment": 8
+    },
+    {
+      "score": 0.8236,
+      "ngram": [
+        1,
+        4
+      ],
+      "sublinear_tf": true,
+      "augment": 4
+    }
+  ],
+  "threshold": 0.57,
+  "coverage_at_threshold": 0.6610169491525424,
+  "precision_at_threshold": 0.8153846153846154,
+  "negative_false_accept_rate": 0.04878048780487805,
+  "lexicon_aliases": 757,
+  "preferred_terms": 56,
+  "evaluation": "Held-out aliases stratified by preferred term plus a deletion typo of each (v1.0 protocol). Hyper-parameters chosen by 4-fold CV within training aliases; deployment index refit on all aliases. Scores describe phrase matching only.",
+  "end_to_end": {
+    "n": 114,
+    "top1": 0.9385964912280702,
+    "recall": 0.9385964912280702,
+    "exact_set": 0.9385964912280702,
+    "abstain": 0.02631578947368421,
+    "v1_0_top1": 0.6842,
+    "benchmark": "data/eval/patient_phrases.json",
+    "description": "Full runtime extractor (dictionary, spelling correction, retrieval, negation) on free-text phrases written independently of the lexicon; exact lexicon aliases excluded."
+  }
+}

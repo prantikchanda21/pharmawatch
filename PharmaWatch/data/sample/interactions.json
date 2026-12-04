@@ -1,0 +1,2402 @@
+[
+  {
+    "generic_name": "levofloxacin",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "arthralgia",
+    "n_reports": 4,
+    "ror": 25.692307692307693,
+    "ror_ci_low": 4.294855682526436,
+    "ror_ci_high": 153.69426200787132,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 2,
+      "c": 13,
+      "d": 167
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "dizziness",
+    "n_reports": 6,
+    "ror": 6.210743801652892,
+    "ror_ci_low": 2.243310919818068,
+    "ror_ci_high": 17.19482494780443,
+    "flagged": true,
+    "evidence_json": {
+      "a": 6,
+      "b": 11,
+      "c": 88,
+      "d": 1002
+    }
+  },
+  {
+    "generic_name": "naproxen",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "vomiting",
+    "n_reports": 3,
+    "ror": 13.894736842105264,
+    "ror_ci_low": 2.1830871359376176,
+    "ror_ci_high": 88.4360998391565,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 2,
+      "c": 19,
+      "d": 176
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "metformin",
+    "meddra_pt": "nausea",
+    "n_reports": 5,
+    "ror": 6.4935064935064934,
+    "ror_ci_low": 2.012274533057951,
+    "ror_ci_high": 20.954211708446184,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 7,
+      "c": 77,
+      "d": 700
+    }
+  },
+  {
+    "generic_name": "lisinopril",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "dizziness",
+    "n_reports": 3,
+    "ror": 9.355263157894736,
+    "ror_ci_low": 1.94977369473087,
+    "ror_ci_high": 44.88774722419426,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 4,
+      "c": 19,
+      "d": 237
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "nausea",
+    "n_reports": 5,
+    "ror": 6.094032549728753,
+    "ror_ci_low": 1.8893291721762888,
+    "ror_ci_high": 19.65630619802251,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 7,
+      "c": 79,
+      "d": 674
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 4,
+    "ror": 7.171084337349398,
+    "ror_ci_low": 1.8885844746424387,
+    "ror_ci_high": 27.229097381579354,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 5,
+      "c": 83,
+      "d": 744
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "aspirin",
+    "meddra_pt": "vomiting",
+    "n_reports": 6,
+    "ror": 4.897560975609756,
+    "ror_ci_low": 1.8507171247187344,
+    "ror_ci_high": 12.960437437709942,
+    "flagged": true,
+    "evidence_json": {
+      "a": 6,
+      "b": 15,
+      "c": 82,
+      "d": 1004
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "renal failure",
+    "n_reports": 4,
+    "ror": 5.760330578512397,
+    "ror_ci_low": 1.7625137545783578,
+    "ror_ci_high": 18.82618407235232,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 11,
+      "c": 44,
+      "d": 697
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 4,
+    "ror": 7.137254901960785,
+    "ror_ci_low": 1.7576773950143407,
+    "ror_ci_high": 28.981659364827657,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 4,
+      "c": 102,
+      "d": 728
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 3,
+    "ror": 6.174927113702624,
+    "ror_ci_low": 1.5485538510659658,
+    "ror_ci_high": 24.622795541332163,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 49,
+      "d": 706
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "amoxicillin",
+    "meddra_pt": "vomiting",
+    "n_reports": 5,
+    "ror": 4.285714285714286,
+    "ror_ci_low": 1.4952618688454706,
+    "ror_ci_high": 12.283699144255849,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 14,
+      "c": 63,
+      "d": 756
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "headache",
+    "n_reports": 6,
+    "ror": 3.900990099009901,
+    "ror_ci_low": 1.4807768366671779,
+    "ror_ci_high": 10.27685156584715,
+    "flagged": true,
+    "evidence_json": {
+      "a": 6,
+      "b": 15,
+      "c": 101,
+      "d": 985
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "pain",
+    "n_reports": 5,
+    "ror": 4.086206896551724,
+    "ror_ci_low": 1.4343133916278958,
+    "ror_ci_high": 11.641170541171801,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 15,
+      "c": 58,
+      "d": 711
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "fatigue",
+    "n_reports": 5,
+    "ror": 4.381067961165049,
+    "ror_ci_low": 1.4063673697388337,
+    "ror_ci_high": 13.647754415626984,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 8,
+      "c": 103,
+      "d": 722
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 4,
+    "ror": 4.329059829059829,
+    "ror_ci_low": 1.364167539145006,
+    "ror_ci_high": 13.73787197379386,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 12,
+      "c": 78,
+      "d": 1013
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 4,
+    "ror": 4.482539682539683,
+    "ror_ci_low": 1.3458711394079976,
+    "ror_ci_high": 14.929484270226084,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 9,
+      "c": 70,
+      "d": 706
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "metformin",
+    "meddra_pt": "dizziness",
+    "n_reports": 4,
+    "ror": 4.67936507936508,
+    "ror_ci_low": 1.3435636638717452,
+    "ror_ci_high": 16.297298099654146,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 7,
+      "c": 90,
+      "d": 737
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "pantoprazole",
+    "meddra_pt": "nausea",
+    "n_reports": 6,
+    "ror": 3.828828828828829,
+    "ror_ci_low": 1.3429932802730509,
+    "ror_ci_high": 10.915862659782002,
+    "flagged": true,
+    "evidence_json": {
+      "a": 6,
+      "b": 9,
+      "c": 148,
+      "d": 850
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "levofloxacin",
+    "meddra_pt": "asthenia",
+    "n_reports": 3,
+    "ror": 5.2125,
+    "ror_ci_low": 1.3410515463451518,
+    "ror_ci_high": 20.260336990064598,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 8,
+      "c": 50,
+      "d": 695
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "aspirin",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 5,
+    "ror": 3.770764119601329,
+    "ror_ci_low": 1.3264035393437514,
+    "ror_ci_high": 10.71971057368226,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 14,
+      "c": 86,
+      "d": 908
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "pantoprazole",
+    "meddra_pt": "nausea",
+    "n_reports": 4,
+    "ror": 4.463855421686747,
+    "ror_ci_low": 1.3158860010049702,
+    "ror_ci_high": 15.142653094952188,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 8,
+      "c": 83,
+      "d": 741
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "weight decreased",
+    "n_reports": 3,
+    "ror": 5.153988868274583,
+    "ror_ci_low": 1.3065768634495185,
+    "ror_ci_high": 20.33068394014512,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 77,
+      "d": 926
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "asthenia",
+    "n_reports": 4,
+    "ror": 4.124156545209177,
+    "ror_ci_low": 1.3025559692890138,
+    "ror_ci_high": 13.057916596609425,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 13,
+      "c": 57,
+      "d": 764
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "gastrointestinal haemorrhage",
+    "n_reports": 5,
+    "ror": 3.521276595744681,
+    "ror_ci_low": 1.2520973171904883,
+    "ror_ci_high": 9.902895480649658,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 15,
+      "c": 94,
+      "d": 993
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "myocardial infarction",
+    "n_reports": 4,
+    "ror": 4.726666666666667,
+    "ror_ci_low": 1.2513886331152835,
+    "ror_ci_high": 17.85326890988276,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 5,
+      "c": 120,
+      "d": 709
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "vomiting",
+    "n_reports": 4,
+    "ror": 3.97678916827853,
+    "ror_ci_low": 1.2420409645642396,
+    "ror_ci_high": 12.732955305130343,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 11,
+      "c": 94,
+      "d": 1028
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "amoxicillin",
+    "meddra_pt": "fatigue",
+    "n_reports": 6,
+    "ror": 3.285878300803674,
+    "ror_ci_low": 1.228170084722726,
+    "ror_ci_high": 8.791124569794409,
+    "flagged": true,
+    "evidence_json": {
+      "a": 6,
+      "b": 13,
+      "c": 134,
+      "d": 954
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "omeprazole",
+    "meddra_pt": "pain",
+    "n_reports": 3,
+    "ror": 4.855010660980811,
+    "ror_ci_low": 1.2270449453251282,
+    "ror_ci_high": 19.20967003534799,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 67,
+      "d": 759
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "pain",
+    "n_reports": 4,
+    "ror": 3.911688311688312,
+    "ror_ci_low": 1.2136862768693235,
+    "ror_ci_high": 12.607298722424654,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 11,
+      "c": 70,
+      "d": 753
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 5,
+    "ror": 3.262987012987013,
+    "ror_ci_low": 1.1919743661714515,
+    "ror_ci_high": 8.932309745149713,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 20,
+      "c": 77,
+      "d": 1005
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "aspirin",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 3,
+    "ror": 5.04578313253012,
+    "ror_ci_low": 1.184349775067265,
+    "ror_ci_high": 21.49696648448258,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 5,
+      "c": 83,
+      "d": 698
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 5,
+    "ror": 3.292151162790698,
+    "ror_ci_low": 1.1773612402438667,
+    "ror_ci_high": 9.205551285533415,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 16,
+      "c": 86,
+      "d": 906
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "omeprazole",
+    "meddra_pt": "nausea",
+    "n_reports": 5,
+    "ror": 3.632575757575758,
+    "ror_ci_low": 1.1740098884180443,
+    "ror_ci_high": 11.239774694153484,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 8,
+      "c": 165,
+      "d": 959
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "fatigue",
+    "n_reports": 4,
+    "ror": 3.8309859154929575,
+    "ror_ci_low": 1.1712641102732544,
+    "ror_ci_high": 12.530438656812782,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 10,
+      "c": 71,
+      "d": 680
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 5,
+    "ror": 3.336347197106691,
+    "ror_ci_low": 1.1708291358045597,
+    "ror_ci_high": 9.507119595202616,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 14,
+      "c": 79,
+      "d": 738
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "fall",
+    "n_reports": 3,
+    "ror": 4.369811320754717,
+    "ror_ci_low": 1.1674403050269788,
+    "ror_ci_high": 16.35651167496295,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 53,
+      "d": 772
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "levofloxacin",
+    "meddra_pt": "pain",
+    "n_reports": 5,
+    "ror": 3.676814988290398,
+    "ror_ci_low": 1.154326939021581,
+    "ror_ci_high": 11.711559352132712,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 7,
+      "c": 183,
+      "d": 942
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "headache",
+    "n_reports": 6,
+    "ror": 2.996975806451613,
+    "ror_ci_low": 1.1513445313397064,
+    "ror_ci_high": 7.801195680327752,
+    "flagged": true,
+    "evidence_json": {
+      "a": 6,
+      "b": 16,
+      "c": 124,
+      "d": 991
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 4,
+    "ror": 3.877906976744186,
+    "ror_ci_low": 1.1436426412792187,
+    "ror_ci_high": 13.149354507681116,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 8,
+      "c": 86,
+      "d": 667
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "metformin",
+    "meddra_pt": "pruritus",
+    "n_reports": 3,
+    "ror": 4.210909090909091,
+    "ror_ci_low": 1.1381517850662604,
+    "ror_ci_high": 15.579429391193663,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 11,
+      "c": 50,
+      "d": 772
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "type 2 diabetes mellitus",
+    "n_reports": 3,
+    "ror": 4.5,
+    "ror_ci_low": 1.103563149605528,
+    "ror_ci_high": 18.349652221749544,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 6,
+      "c": 78,
+      "d": 702
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 4,
+    "ror": 3.4033333333333333,
+    "ror_ci_low": 1.0775211897773145,
+    "ror_ci_high": 10.749373550761918,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 12,
+      "c": 100,
+      "d": 1021
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "arthralgia",
+    "n_reports": 3,
+    "ror": 3.9623376623376623,
+    "ror_ci_low": 1.068195992969361,
+    "ror_ci_high": 14.697789407294485,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 77,
+      "d": 1017
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "nausea",
+    "n_reports": 4,
+    "ror": 3.4314980793854035,
+    "ror_ci_low": 1.0647609456772766,
+    "ror_ci_high": 11.058988514399088,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 11,
+      "c": 71,
+      "d": 670
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "blood glucose increased",
+    "n_reports": 5,
+    "ror": 3.03228021978022,
+    "ror_ci_low": 1.0611202720184223,
+    "ror_ci_high": 8.665109482623047,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 13,
+      "c": 112,
+      "d": 883
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "nausea",
+    "n_reports": 4,
+    "ror": 3.3825042881646654,
+    "ror_ci_low": 1.0584637831068135,
+    "ror_ci_high": 10.809378121440893,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 11,
+      "c": 106,
+      "d": 986
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "omeprazole",
+    "meddra_pt": "nausea",
+    "n_reports": 6,
+    "ror": 2.8614864864864864,
+    "ror_ci_low": 1.0574977556631697,
+    "ror_ci_high": 7.742905238801113,
+    "flagged": true,
+    "evidence_json": {
+      "a": 6,
+      "b": 12,
+      "c": 148,
+      "d": 847
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 3,
+    "ror": 3.925352112676056,
+    "ror_ci_low": 1.05638177820748,
+    "ror_ci_high": 14.586004346493063,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 71,
+      "d": 929
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "pain",
+    "n_reports": 4,
+    "ror": 3.301098901098901,
+    "ror_ci_low": 1.048255399306702,
+    "ror_ci_high": 10.395609659672278,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 13,
+      "c": 70,
+      "d": 751
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "omeprazole",
+    "meddra_pt": "pain",
+    "n_reports": 5,
+    "ror": 3.21379781420765,
+    "ror_ci_low": 1.0396839536642448,
+    "ror_ci_high": 9.934265460387543,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 8,
+      "c": 183,
+      "d": 941
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 5,
+    "ror": 2.8891509433962264,
+    "ror_ci_low": 1.0376514907010657,
+    "ror_ci_high": 8.044312804955077,
+    "flagged": true,
+    "evidence_json": {
+      "a": 5,
+      "b": 16,
+      "c": 106,
+      "d": 980
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 3,
+    "ror": 4.166666666666667,
+    "ror_ci_low": 1.0224015135871056,
+    "ror_ci_high": 16.980717340880577,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 6,
+      "c": 81,
+      "d": 675
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "nausea",
+    "n_reports": 3,
+    "ror": 4.166666666666667,
+    "ror_ci_low": 1.0224015135871056,
+    "ror_ci_high": 16.980717340880577,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 6,
+      "c": 81,
+      "d": 675
+    }
+  },
+  {
+    "generic_name": "diclofenac",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "nausea",
+    "n_reports": 3,
+    "ror": 4.285714285714286,
+    "ror_ci_low": 1.0187642812135436,
+    "ror_ci_high": 18.02904487080807,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 18,
+      "d": 180
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "headache",
+    "n_reports": 3,
+    "ror": 3.8383838383838382,
+    "ror_ci_low": 1.0145021133202867,
+    "ror_ci_high": 14.52258235574011,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 9,
+      "c": 66,
+      "d": 760
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "levofloxacin",
+    "meddra_pt": "headache",
+    "n_reports": 3,
+    "ror": 3.8383838383838382,
+    "ror_ci_low": 1.0145021133202867,
+    "ror_ci_high": 14.52258235574011,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 9,
+      "c": 66,
+      "d": 760
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "nausea",
+    "n_reports": 6,
+    "ror": 2.6848030018761726,
+    "ror_ci_low": 1.0061858436908544,
+    "ror_ci_high": 7.163852685943753,
+    "flagged": true,
+    "evidence_json": {
+      "a": 6,
+      "b": 13,
+      "c": 164,
+      "d": 954
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 4,
+    "ror": 3.598870056497175,
+    "ror_ci_low": 1.000286660558251,
+    "ror_ci_high": 12.948153958509915,
+    "flagged": true,
+    "evidence_json": {
+      "a": 4,
+      "b": 6,
+      "c": 118,
+      "d": 637
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 3,
+    "ror": 3.9246031746031744,
+    "ror_ci_low": 1.0002290486873853,
+    "ror_ci_high": 15.398982961270967,
+    "flagged": true,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 108,
+      "d": 989
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "dizziness",
+    "n_reports": 3,
+    "ror": 3.62,
+    "ror_ci_low": 0.9893020186856517,
+    "ror_ci_high": 13.24610660090434,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 12,
+      "c": 50,
+      "d": 724
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "asthenia",
+    "n_reports": 3,
+    "ror": 3.589655172413793,
+    "ror_ci_low": 0.9610842819766431,
+    "ror_ci_high": 13.407382160423527,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 58,
+      "d": 694
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "nausea",
+    "n_reports": 3,
+    "ror": 3.863157894736842,
+    "ror_ci_low": 0.9504455029457174,
+    "ror_ci_high": 15.702098514237427,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 6,
+      "c": 95,
+      "d": 734
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "rash",
+    "n_reports": 4,
+    "ror": 2.8403361344537816,
+    "ror_ci_low": 0.9482169555263007,
+    "ror_ci_high": 8.508083840586927,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 21,
+      "c": 68,
+      "d": 1014
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "pyrexia",
+    "n_reports": 3,
+    "ror": 3.408284023668639,
+    "ror_ci_low": 0.9415498296715354,
+    "ror_ci_high": 12.337530760371259,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 13,
+      "c": 52,
+      "d": 768
+    }
+  },
+  {
+    "generic_name": "ciprofloxacin",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "tendon rupture",
+    "n_reports": 4,
+    "ror": 8.547945205479452,
+    "ror_ci_low": 0.9387448304616041,
+    "ror_ci_high": 77.83517401629803,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 1,
+      "c": 73,
+      "d": 156
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 4,
+    "ror": 2.959839357429719,
+    "ror_ci_low": 0.9333256427983944,
+    "ror_ci_high": 9.386487009531718,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 12,
+      "c": 83,
+      "d": 737
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "pantoprazole",
+    "meddra_pt": "fatigue",
+    "n_reports": 7,
+    "ror": 2.2840830449826988,
+    "ror_ci_low": 0.9330732332447806,
+    "ror_ci_high": 5.591238897974914,
+    "flagged": false,
+    "evidence_json": {
+      "a": 7,
+      "b": 17,
+      "c": 170,
+      "d": 943
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 5,
+    "ror": 2.557544757033248,
+    "ror_ci_low": 0.9262589161588691,
+    "ror_ci_high": 7.061778375482172,
+    "flagged": false,
+    "evidence_json": {
+      "a": 5,
+      "b": 17,
+      "c": 115,
+      "d": 1000
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "amoxicillin",
+    "meddra_pt": "nausea",
+    "n_reports": 6,
+    "ror": 2.4469111969111967,
+    "ror_ci_low": 0.9255455887781608,
+    "ror_ci_high": 6.469021599977036,
+    "flagged": false,
+    "evidence_json": {
+      "a": 6,
+      "b": 14,
+      "c": 148,
+      "d": 845
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "metformin",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 5,
+    "ror": 2.7051282051282053,
+    "ror_ci_low": 0.9081409800770691,
+    "ror_ci_high": 8.05791035391788,
+    "flagged": false,
+    "evidence_json": {
+      "a": 5,
+      "b": 10,
+      "c": 117,
+      "d": 633
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "headache",
+    "n_reports": 4,
+    "ror": 2.8744588744588744,
+    "ror_ci_low": 0.9017318756241194,
+    "ror_ci_high": 9.162938612141899,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 11,
+      "c": 126,
+      "d": 996
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 3,
+    "ror": 3.452054794520548,
+    "ror_ci_low": 0.8960481652238896,
+    "ror_ci_high": 13.299153736222157,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 8,
+      "c": 73,
+      "d": 672
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 3,
+    "ror": 3.4444444444444446,
+    "ror_ci_low": 0.8959823709072465,
+    "ror_ci_high": 13.241552418995528,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 8,
+      "c": 81,
+      "d": 744
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 5,
+    "ror": 2.535321821036107,
+    "ror_ci_low": 0.892139783378406,
+    "ror_ci_high": 7.204988339249333,
+    "flagged": false,
+    "evidence_json": {
+      "a": 5,
+      "b": 14,
+      "c": 91,
+      "d": 646
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 4,
+    "ror": 2.7146666666666666,
+    "ror_ci_low": 0.8840451008971534,
+    "ror_ci_high": 8.336017137171423,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 15,
+      "c": 100,
+      "d": 1018
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 3,
+    "ror": 3.3145539906103285,
+    "ror_ci_low": 0.8772750731156316,
+    "ror_ci_high": 12.523173738030945,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 9,
+      "c": 71,
+      "d": 706
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 3,
+    "ror": 3.5161290322580645,
+    "ror_ci_low": 0.8646011526051341,
+    "ror_ci_high": 14.299267742399511,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 6,
+      "c": 93,
+      "d": 654
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "pantoprazole",
+    "meddra_pt": "dizziness",
+    "n_reports": 3,
+    "ror": 3.0942857142857143,
+    "ror_ci_low": 0.8607686017893865,
+    "ror_ci_high": 11.123319393538212,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 14,
+      "c": 50,
+      "d": 722
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "vomiting",
+    "n_reports": 4,
+    "ror": 2.611190817790531,
+    "ror_ci_low": 0.8584734826082283,
+    "ror_ci_high": 7.942374022081681,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 17,
+      "c": 82,
+      "d": 910
+    }
+  },
+  {
+    "generic_name": "lisinopril",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 5,
+    "ror": 3.6458333333333335,
+    "ror_ci_low": 0.8504126499609163,
+    "ror_ci_high": 15.63017753211377,
+    "flagged": false,
+    "evidence_json": {
+      "a": 5,
+      "b": 3,
+      "c": 80,
+      "d": 175
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "pantoprazole",
+    "meddra_pt": "gastrointestinal haemorrhage",
+    "n_reports": 3,
+    "ror": 3.11875,
+    "ror_ci_low": 0.8439294140565654,
+    "ror_ci_high": 11.525373331575883,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 96,
+      "d": 998
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "asthenia",
+    "n_reports": 3,
+    "ror": 3.0397877984084882,
+    "ror_ci_low": 0.8422439187285317,
+    "ror_ci_high": 10.971061534409747,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 13,
+      "c": 58,
+      "d": 764
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "pruritus",
+    "n_reports": 3,
+    "ror": 2.9853228962818004,
+    "ror_ci_low": 0.8388897877201492,
+    "ror_ci_high": 10.623746915890958,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 14,
+      "c": 73,
+      "d": 1017
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 4,
+    "ror": 2.599647266313933,
+    "ror_ci_low": 0.8358733218883477,
+    "ror_ci_high": 8.08515564773131,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 14,
+      "c": 81,
+      "d": 737
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "rash",
+    "n_reports": 3,
+    "ror": 2.9565217391304346,
+    "ror_ci_low": 0.8358151888281656,
+    "ror_ci_high": 10.4580784254543,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 15,
+      "c": 69,
+      "d": 1020
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 3,
+    "ror": 3.29064039408867,
+    "ror_ci_low": 0.8354608786483009,
+    "ror_ci_high": 12.960887194056598,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 87,
+      "d": 668
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "arthralgia",
+    "n_reports": 3,
+    "ror": 3.044709388971684,
+    "ror_ci_low": 0.827110770872067,
+    "ror_ci_high": 11.207997271657096,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 11,
+      "c": 61,
+      "d": 681
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "amoxicillin",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 4,
+    "ror": 2.533333333333333,
+    "ror_ci_low": 0.8205135893922293,
+    "ror_ci_high": 7.821659337210434,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 15,
+      "c": 78,
+      "d": 741
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 3,
+    "ror": 3.140625,
+    "ror_ci_low": 0.8180825362146871,
+    "ror_ci_high": 12.05688295983444,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 8,
+      "c": 88,
+      "d": 737
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "omeprazole",
+    "meddra_pt": "headache",
+    "n_reports": 3,
+    "ror": 2.9439655172413794,
+    "ror_ci_low": 0.8077487821550403,
+    "ror_ci_high": 10.729738203483619,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 12,
+      "c": 58,
+      "d": 683
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "metformin",
+    "meddra_pt": "asthenia",
+    "n_reports": 3,
+    "ror": 3.0303030303030303,
+    "ror_ci_low": 0.8033009521045037,
+    "ror_ci_high": 11.431253045831221,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 9,
+      "c": 77,
+      "d": 700
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "dizziness",
+    "n_reports": 4,
+    "ror": 2.499145299145299,
+    "ror_ci_low": 0.7977878383718672,
+    "ror_ci_high": 7.828807266586546,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 13,
+      "c": 90,
+      "d": 731
+    }
+  },
+  {
+    "generic_name": "diclofenac",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "rash",
+    "n_reports": 3,
+    "ror": 3.260869565217391,
+    "ror_ci_low": 0.7876677002281042,
+    "ror_ci_high": 13.499690692257307,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 23,
+      "d": 175
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "pyrexia",
+    "n_reports": 3,
+    "ror": 2.729946524064171,
+    "ror_ci_low": 0.780276389752759,
+    "ror_ci_high": 9.551241229548813,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 17,
+      "c": 66,
+      "d": 1021
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "headache",
+    "n_reports": 3,
+    "ror": 2.8214285714285716,
+    "ror_ci_low": 0.7757704541134147,
+    "ror_ci_high": 10.26135906757501,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 12,
+      "c": 63,
+      "d": 711
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "arthralgia",
+    "n_reports": 4,
+    "ror": 2.339100346020761,
+    "ror_ci_low": 0.7723576834920852,
+    "ror_ci_high": 7.084011133308694,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 17,
+      "c": 102,
+      "d": 1014
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "omeprazole",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 4,
+    "ror": 2.4006968641114983,
+    "ror_ci_low": 0.7719773529167356,
+    "ror_ci_high": 7.465692369833559,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 14,
+      "c": 82,
+      "d": 689
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 3,
+    "ror": 3.016643550624133,
+    "ror_ci_low": 0.7679429573536097,
+    "ror_ci_high": 11.850018578049013,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 103,
+      "d": 725
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "pantoprazole",
+    "meddra_pt": "headache",
+    "n_reports": 5,
+    "ror": 2.08,
+    "ror_ci_low": 0.7632313437769669,
+    "ror_ci_high": 5.66853030247703,
+    "flagged": false,
+    "evidence_json": {
+      "a": 5,
+      "b": 19,
+      "c": 125,
+      "d": 988
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "pantoprazole",
+    "meddra_pt": "vomiting",
+    "n_reports": 3,
+    "ror": 2.7560240963855422,
+    "ror_ci_low": 0.7624780820689883,
+    "ror_ci_high": 9.961819229277852,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 12,
+      "c": 83,
+      "d": 915
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "fatigue",
+    "n_reports": 3,
+    "ror": 2.8333333333333335,
+    "ror_ci_low": 0.7622787040392459,
+    "ror_ci_high": 10.531289586393154,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 72,
+      "d": 680
+    }
+  },
+  {
+    "generic_name": "ciprofloxacin",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "tendon rupture",
+    "n_reports": 4,
+    "ror": 4.2465753424657535,
+    "ror_ci_low": 0.760371652417951,
+    "ror_ci_high": 23.71656292274001,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 2,
+      "c": 73,
+      "d": 155
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "renal failure",
+    "n_reports": 3,
+    "ror": 2.667091836734694,
+    "ror_ci_low": 0.7514747558658312,
+    "ror_ci_high": 9.465891981136451,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 16,
+      "c": 49,
+      "d": 697
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 4,
+    "ror": 2.2555555555555555,
+    "ror_ci_low": 0.7487590500768498,
+    "ror_ci_high": 6.794616857953657,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 18,
+      "c": 100,
+      "d": 1015
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "fatigue",
+    "n_reports": 3,
+    "ror": 2.8666666666666667,
+    "ror_ci_low": 0.7468870210661175,
+    "ror_ci_high": 11.002705290082027,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 8,
+      "c": 90,
+      "d": 688
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "fatigue",
+    "n_reports": 4,
+    "ror": 2.340686274509804,
+    "ror_ci_low": 0.7442844481614745,
+    "ror_ci_high": 7.361180593269554,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 12,
+      "c": 136,
+      "d": 955
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "metformin",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 3,
+    "ror": 2.7534246575342465,
+    "ror_ci_low": 0.7409625605588883,
+    "ror_ci_high": 10.231754947239406,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 73,
+      "d": 670
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "drug dependence",
+    "n_reports": 5,
+    "ror": 2.043918918918919,
+    "ror_ci_low": 0.7377698804980226,
+    "ror_ci_high": 5.662476413776395,
+    "flagged": false,
+    "evidence_json": {
+      "a": 5,
+      "b": 16,
+      "c": 148,
+      "d": 968
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "asthenia",
+    "n_reports": 3,
+    "ror": 2.7233766233766232,
+    "ror_ci_low": 0.7337068450107772,
+    "ror_ci_high": 10.108642550070954,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 77,
+      "d": 699
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 3,
+    "ror": 2.765432098765432,
+    "ror_ci_low": 0.7337040071928002,
+    "ror_ci_high": 10.423296885269114,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 9,
+      "c": 81,
+      "d": 672
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "arthralgia",
+    "n_reports": 4,
+    "ror": 2.206971677559913,
+    "ror_ci_low": 0.7328788620801627,
+    "ror_ci_high": 6.646015102314212,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 18,
+      "c": 102,
+      "d": 1013
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "levofloxacin",
+    "meddra_pt": "dizziness",
+    "n_reports": 3,
+    "ror": 2.6923076923076925,
+    "ror_ci_low": 0.7158408430049593,
+    "ror_ci_high": 10.1258831217723,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 9,
+      "c": 91,
+      "d": 735
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "arthralgia",
+    "n_reports": 3,
+    "ror": 2.5687263556116013,
+    "ror_ci_low": 0.7124546989061604,
+    "ror_ci_high": 9.261438095845515,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 13,
+      "c": 61,
+      "d": 679
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "pain",
+    "n_reports": 3,
+    "ror": 2.5687263556116013,
+    "ror_ci_low": 0.7124546989061604,
+    "ror_ci_high": 9.261438095845515,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 13,
+      "c": 61,
+      "d": 679
+    }
+  },
+  {
+    "generic_name": "ibuprofen",
+    "concomitant_generic": "aspirin",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 4,
+    "ror": 2.152831225948323,
+    "ror_ci_low": 0.71137411346791,
+    "ror_ci_high": 6.515112371497941,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 17,
+      "c": 107,
+      "d": 979
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "levofloxacin",
+    "meddra_pt": "headache",
+    "n_reports": 3,
+    "ror": 2.6194225721784776,
+    "ror_ci_low": 0.6999852520074767,
+    "ror_ci_high": 9.802170248530928,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 9,
+      "c": 127,
+      "d": 998
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "amoxicillin",
+    "meddra_pt": "headache",
+    "n_reports": 4,
+    "ror": 2.0994708994708993,
+    "ror_ci_low": 0.6860966284859951,
+    "ror_ci_high": 6.424427514607909,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 15,
+      "c": 126,
+      "d": 992
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "atorvastatin",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 3,
+    "ror": 2.629032258064516,
+    "ror_ci_low": 0.6852454853489833,
+    "ror_ci_high": 10.086619703045173,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 8,
+      "c": 93,
+      "d": 652
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "levofloxacin",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 4,
+    "ror": 2.0948275862068964,
+    "ror_ci_low": 0.6848676678147662,
+    "ror_ci_high": 6.407519032012913,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 16,
+      "c": 87,
+      "d": 729
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 3,
+    "ror": 2.4993773349937736,
+    "ror_ci_low": 0.6816482634652374,
+    "ror_ci_high": 9.16438491447746,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 11,
+      "c": 73,
+      "d": 669
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "paracetamol",
+    "meddra_pt": "diarrhoea",
+    "n_reports": 3,
+    "ror": 2.474264705882353,
+    "ror_ci_low": 0.6814179033089647,
+    "ror_ci_high": 8.98418695054346,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 12,
+      "c": 68,
+      "d": 673
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "headache",
+    "n_reports": 3,
+    "ror": 2.4027777777777777,
+    "ror_ci_low": 0.6789363035308708,
+    "ror_ci_high": 8.503509120602217,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 16,
+      "c": 54,
+      "d": 692
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "dizziness",
+    "n_reports": 3,
+    "ror": 2.3689024390243905,
+    "ror_ci_low": 0.6763500395947599,
+    "ror_ci_high": 8.297033247721838,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 16,
+      "c": 82,
+      "d": 1036
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "nausea",
+    "n_reports": 3,
+    "ror": 2.4851851851851854,
+    "ror_ci_low": 0.6701062863804426,
+    "ror_ci_high": 9.216665371137129,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 81,
+      "d": 671
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "diclofenac",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 3,
+    "ror": 2.4851851851851854,
+    "ror_ci_low": 0.6701062863804426,
+    "ror_ci_high": 9.216665371137129,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 81,
+      "d": 671
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "aspirin",
+    "meddra_pt": "lactic acidosis",
+    "n_reports": 3,
+    "ror": 2.331081081081081,
+    "ror_ci_low": 0.6640857680875749,
+    "ror_ci_high": 8.182586147302516,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 16,
+      "c": 74,
+      "d": 920
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "fatigue",
+    "n_reports": 4,
+    "ror": 2.040449438202247,
+    "ror_ci_low": 0.6625291598466629,
+    "ror_ci_high": 6.284151947098389,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 15,
+      "c": 89,
+      "d": 681
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 3,
+    "ror": 2.676470588235294,
+    "ror_ci_low": 0.6602186307000848,
+    "ror_ci_high": 10.850185796926892,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 6,
+      "c": 119,
+      "d": 637
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "enalapril",
+    "meddra_pt": "nausea",
+    "n_reports": 4,
+    "ror": 2.094194961664841,
+    "ror_ci_low": 0.6590010577982398,
+    "ror_ci_high": 6.65500075540868,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 11,
+      "c": 166,
+      "d": 956
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 3,
+    "ror": 2.396103896103896,
+    "ror_ci_low": 0.655355554120531,
+    "ror_ci_high": 8.760609175928865,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 11,
+      "c": 84,
+      "d": 738
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "nausea",
+    "n_reports": 3,
+    "ror": 2.396103896103896,
+    "ror_ci_low": 0.655355554120531,
+    "ror_ci_high": 8.760609175928865,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 11,
+      "c": 84,
+      "d": 738
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "vomiting",
+    "n_reports": 3,
+    "ror": 2.31203007518797,
+    "ror_ci_low": 0.6528310821577165,
+    "ror_ci_high": 8.188156499696628,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 14,
+      "c": 95,
+      "d": 1025
+    }
+  },
+  {
+    "generic_name": "ciprofloxacin",
+    "concomitant_generic": "amoxicillin",
+    "meddra_pt": "tendon rupture",
+    "n_reports": 3,
+    "ror": 6.324324324324325,
+    "ror_ci_low": 0.6468398432425697,
+    "ror_ci_high": 61.83459256117766,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 1,
+      "c": 74,
+      "d": 156
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "aspirin",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 3,
+    "ror": 2.344988344988345,
+    "ror_ci_low": 0.6449261425455866,
+    "ror_ci_high": 8.526511759046086,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 11,
+      "c": 117,
+      "d": 1006
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "myalgia",
+    "n_reports": 3,
+    "ror": 2.33,
+    "ror_ci_low": 0.6430544082060841,
+    "ror_ci_high": 8.442364955004185,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 12,
+      "c": 75,
+      "d": 699
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "omeprazole",
+    "meddra_pt": "headache",
+    "n_reports": 3,
+    "ror": 2.2476190476190476,
+    "ror_ci_low": 0.6336603511219009,
+    "ror_ci_high": 7.972396212380522,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 15,
+      "c": 63,
+      "d": 708
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "amoxicillin",
+    "meddra_pt": "headache",
+    "n_reports": 3,
+    "ror": 2.1915739268680445,
+    "ror_ci_low": 0.6278704454370221,
+    "ror_ci_high": 7.6496613462746295,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 17,
+      "c": 74,
+      "d": 919
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "omeprazole",
+    "meddra_pt": "vomiting",
+    "n_reports": 3,
+    "ror": 2.197590361445783,
+    "ror_ci_low": 0.623469997185505,
+    "ror_ci_high": 7.74600769647378,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 15,
+      "c": 83,
+      "d": 912
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 3,
+    "ror": 2.2530487804878048,
+    "ror_ci_low": 0.6229463586396179,
+    "ror_ci_high": 8.148741439540615,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 12,
+      "c": 82,
+      "d": 739
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "lisinopril",
+    "meddra_pt": "myocardial infarction",
+    "n_reports": 4,
+    "ror": 1.95,
+    "ror_ci_low": 0.6186468246222068,
+    "ror_ci_high": 6.146479459135829,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 12,
+      "c": 120,
+      "d": 702
+    }
+  },
+  {
+    "generic_name": "metformin",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "nausea",
+    "n_reports": 3,
+    "ror": 2.4181646168401136,
+    "ror_ci_low": 0.6184452791182603,
+    "ror_ci_high": 9.45519403507213,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 7,
+      "c": 151,
+      "d": 852
+    }
+  },
+  {
+    "generic_name": "atorvastatin",
+    "concomitant_generic": "levothyroxine",
+    "meddra_pt": "fatigue",
+    "n_reports": 3,
+    "ror": 2.2866666666666666,
+    "ror_ci_low": 0.617724560082865,
+    "ror_ci_high": 8.464686014334639,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 10,
+      "c": 90,
+      "d": 686
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "ibuprofen",
+    "meddra_pt": "acute kidney injury",
+    "n_reports": 3,
+    "ror": 2.255892255892256,
+    "ror_ci_low": 0.6164780429318748,
+    "ror_ci_high": 8.255038323817525,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 11,
+      "c": 81,
+      "d": 670
+    }
+  },
+  {
+    "generic_name": "paracetamol",
+    "concomitant_generic": "ciprofloxacin",
+    "meddra_pt": "nausea",
+    "n_reports": 5,
+    "ror": 1.6934046345811051,
+    "ror_ci_low": 0.6163055325883694,
+    "ror_ci_high": 4.652918243938676,
+    "flagged": false,
+    "evidence_json": {
+      "a": 5,
+      "b": 17,
+      "c": 165,
+      "d": 950
+    }
+  },
+  {
+    "generic_name": "amoxicillin",
+    "concomitant_generic": "aspirin",
+    "meddra_pt": "vomiting",
+    "n_reports": 3,
+    "ror": 2.1898238747553815,
+    "ror_ci_low": 0.6150183789435575,
+    "ror_ci_high": 7.79704926978899,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 14,
+      "c": 73,
+      "d": 746
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "amoxicillin",
+    "meddra_pt": "dyspnoea",
+    "n_reports": 4,
+    "ror": 1.8745098039215686,
+    "ror_ci_low": 0.6102177318833498,
+    "ror_ci_high": 5.7582512296935,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 15,
+      "c": 102,
+      "d": 717
+    }
+  },
+  {
+    "generic_name": "aspirin",
+    "concomitant_generic": "simvastatin",
+    "meddra_pt": "fatigue",
+    "n_reports": 3,
+    "ror": 2.2888888888888888,
+    "ror_ci_low": 0.6098503023606553,
+    "ror_ci_high": 8.590653026487717,
+    "flagged": false,
+    "evidence_json": {
+      "a": 3,
+      "b": 9,
+      "c": 105,
+      "d": 721
+    }
+  },
+  {
+    "generic_name": "omeprazole",
+    "concomitant_generic": "pantoprazole",
+    "meddra_pt": "chronic kidney disease",
+    "n_reports": 4,
+    "ror": 1.9476117103235748,
+    "ror_ci_low": 0.6098472468021576,
+    "ror_ci_high": 6.219904072831014,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 11,
+      "c": 118,
+      "d": 632
+    }
+  },
+  {
+    "generic_name": "pantoprazole",
+    "concomitant_generic": "naproxen",
+    "meddra_pt": "fatigue",
+    "n_reports": 4,
+    "ror": 1.8695652173913044,
+    "ror_ci_low": 0.6073384241052211,
+    "ror_ci_high": 5.755068283764376,
+    "flagged": false,
+    "evidence_json": {
+      "a": 4,
+      "b": 15,
+      "c": 92,
+      "d": 645
+    }
+  }
+]

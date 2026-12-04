@@ -1,0 +1,14 @@
+{
+  "intercept": -4.02275167920275,
+  "coefficients": {
+    "age_decades": 0.06744105499255591,
+    "age_missing": 0.09998014235280546,
+    "concomitant_count": 0.17525063895310736,
+    "moderate": 0.7788956282343272,
+    "severe": 3.2019196743691385,
+    "life_threatening": 4.207643292913773
+  },
+  "age_imputation": 45,
+  "endpoint": "simulated hospitalisation",
+  "threshold": 0.5
+}

@@ -1,0 +1,580 @@
+[
+  {
+    "name": "gps-prior",
+    "version": "1.0",
+    "metrics_json": {
+      "alpha": 0.8285641453901852,
+      "beta": 0.47605530194538526,
+      "fit_cells": 245,
+      "negative_log_likelihood": 1121.0934977562338
+    },
+    "trained_at": "2026-12-03T00:00:00Z"
+  },
+  {
+    "name": "severity-logistic",
+    "version": "1.0",
+    "metrics_json": {
+      "roc_auc": 0.8245629742373033,
+      "confusion_matrix": [
+        [
+          2071,
+          7
+        ],
+        [
+          159,
+          13
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0019249278152069298,
+          "tpr": 0.046511627906976744
+        },
+        {
+          "fpr": 0.004812319538017324,
+          "tpr": 0.0755813953488372
+        },
+        {
+          "fpr": 0.01010587102983638,
+          "tpr": 0.08139534883720931
+        },
+        {
+          "fpr": 0.01203079884504331,
+          "tpr": 0.13953488372093023
+        },
+        {
+          "fpr": 0.015399422521655439,
+          "tpr": 0.16279069767441862
+        },
+        {
+          "fpr": 0.021174205967276226,
+          "tpr": 0.20348837209302326
+        },
+        {
+          "fpr": 0.02791145332050048,
+          "tpr": 0.27325581395348836
+        },
+        {
+          "fpr": 0.030798845043310877,
+          "tpr": 0.3081395348837209
+        },
+        {
+          "fpr": 0.03512993262752647,
+          "tpr": 0.3546511627906977
+        },
+        {
+          "fpr": 0.04331087584215592,
+          "tpr": 0.38953488372093026
+        },
+        {
+          "fpr": 0.04812319538017324,
+          "tpr": 0.4476744186046512
+        },
+        {
+          "fpr": 0.05582290664100096,
+          "tpr": 0.4883720930232558
+        },
+        {
+          "fpr": 0.060153994225216556,
+          "tpr": 0.5406976744186046
+        },
+        {
+          "fpr": 0.07074109720885467,
+          "tpr": 0.5465116279069767
+        },
+        {
+          "fpr": 0.07844080846968239,
+          "tpr": 0.5755813953488372
+        },
+        {
+          "fpr": 0.08710298363811357,
+          "tpr": 0.5872093023255814
+        },
+        {
+          "fpr": 0.09817131857555342,
+          "tpr": 0.6162790697674418
+        },
+        {
+          "fpr": 0.10346487006737247,
+          "tpr": 0.6337209302325582
+        },
+        {
+          "fpr": 0.11838306063522618,
+          "tpr": 0.6337209302325582
+        },
+        {
+          "fpr": 0.12704523580365737,
+          "tpr": 0.6453488372093024
+        },
+        {
+          "fpr": 0.13907603464870066,
+          "tpr": 0.6511627906976745
+        },
+        {
+          "fpr": 0.15495668912415783,
+          "tpr": 0.6744186046511628
+        },
+        {
+          "fpr": 0.16361886429258904,
+          "tpr": 0.6976744186046512
+        },
+        {
+          "fpr": 0.1823869104908566,
+          "tpr": 0.7151162790697675
+        },
+        {
+          "fpr": 0.2136669874879692,
+          "tpr": 0.7325581395348837
+        },
+        {
+          "fpr": 0.23099133782483156,
+          "tpr": 0.7383720930232558
+        },
+        {
+          "fpr": 0.2593840230991338,
+          "tpr": 0.7383720930232558
+        },
+        {
+          "fpr": 0.2834456207892204,
+          "tpr": 0.7616279069767442
+        },
+        {
+          "fpr": 0.3055822906641001,
+          "tpr": 0.7616279069767442
+        },
+        {
+          "fpr": 0.3224254090471607,
+          "tpr": 0.7790697674418605
+        },
+        {
+          "fpr": 0.3469682386910491,
+          "tpr": 0.7906976744186046
+        },
+        {
+          "fpr": 0.3647738209817132,
+          "tpr": 0.8023255813953488
+        },
+        {
+          "fpr": 0.3816169393647738,
+          "tpr": 0.8197674418604651
+        },
+        {
+          "fpr": 0.40038498556304136,
+          "tpr": 0.8372093023255814
+        },
+        {
+          "fpr": 0.41530317613089507,
+          "tpr": 0.8430232558139535
+        },
+        {
+          "fpr": 0.42685274302213666,
+          "tpr": 0.8604651162790697
+        },
+        {
+          "fpr": 0.4345524542829644,
+          "tpr": 0.8662790697674418
+        },
+        {
+          "fpr": 0.4523580365736285,
+          "tpr": 0.872093023255814
+        },
+        {
+          "fpr": 0.46342637151106836,
+          "tpr": 0.877906976744186
+        },
+        {
+          "fpr": 0.4821944177093359,
+          "tpr": 0.877906976744186
+        },
+        {
+          "fpr": 0.4937439846005775,
+          "tpr": 0.8895348837209303
+        },
+        {
+          "fpr": 0.5101058710298364,
+          "tpr": 0.8895348837209303
+        },
+        {
+          "fpr": 0.5293551491819056,
+          "tpr": 0.9011627906976745
+        },
+        {
+          "fpr": 0.5548604427333975,
+          "tpr": 0.9011627906976745
+        },
+        {
+          "fpr": 0.5726660250240616,
+          "tpr": 0.9186046511627907
+        },
+        {
+          "fpr": 0.6034648700673725,
+          "tpr": 0.9302325581395349
+        },
+        {
+          "fpr": 0.62223291626564,
+          "tpr": 0.9302325581395349
+        },
+        {
+          "fpr": 0.6737247353224254,
+          "tpr": 0.9418604651162791
+        },
+        {
+          "fpr": 0.706929740134745,
+          "tpr": 0.9593023255813954
+        },
+        {
+          "fpr": 0.7333974975938402,
+          "tpr": 0.9651162790697675
+        },
+        {
+          "fpr": 0.7598652550529356,
+          "tpr": 0.9651162790697675
+        },
+        {
+          "fpr": 0.8031761308950914,
+          "tpr": 0.9651162790697675
+        },
+        {
+          "fpr": 0.8527430221366699,
+          "tpr": 0.9709302325581395
+        },
+        {
+          "fpr": 0.8811357074109721,
+          "tpr": 0.9709302325581395
+        },
+        {
+          "fpr": 0.9066410009624639,
+          "tpr": 0.9767441860465116
+        },
+        {
+          "fpr": 0.933589990375361,
+          "tpr": 0.9825581395348837
+        },
+        {
+          "fpr": 0.9619826756496631,
+          "tpr": 0.9883720930232558
+        },
+        {
+          "fpr": 0.9860442733397498,
+          "tpr": 0.9941860465116279
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "features": {
+        "age_decades": 0.06744105499255591,
+        "age_missing": 0.09998014235280546,
+        "concomitant_count": 0.17525063895310736,
+        "moderate": 0.7788956282343272,
+        "severe": 3.2019196743691385,
+        "life_threatening": 4.207643292913773
+      },
+      "n_train": 6750,
+      "n_test": 2250,
+      "positive_label": "hospitalised",
+      "training_source": "Simulated cases only. Outcome generated probabilistically from severity and age.",
+      "decision_threshold": 0.5
+    },
+    "trained_at": "2026-12-03T00:00:00Z"
+  },
+  {
+    "name": "window-isolation-forest",
+    "version": "1.0",
+    "metrics_json": {
+      "n_windows": 448,
+      "n_training_windows": 352,
+      "threshold": 0.5392134624217491,
+      "features": [
+        "report_count",
+        "severe_share",
+        "older_share",
+        "missing_age_share",
+        "unlisted_share",
+        "largest_region_share"
+      ],
+      "contamination": 0.05,
+      "evaluation": "Latest six windows per drug scored against earlier drug weeks; shared by all pairs of that drug."
+    },
+    "trained_at": "2026-12-03T00:00:00Z"
+  },
+  {
+    "name": "planted-validation",
+    "version": "1.0",
+    "metrics_json": {
+      "pair_precision_at_k": 1.0,
+      "recall": 1.0,
+      "precision_at_k": 0.2,
+      "k": 5,
+      "detected": 5,
+      "total": 5,
+      "eligible_cells": 2820,
+      "emerging_cells": 30,
+      "reports": 9000,
+      "ranked": [
+        {
+          "generic_name": "ibuprofen",
+          "meddra_pt": "gastrointestinal haemorrhage",
+          "scope_type": "global",
+          "scope_value": "all",
+          "rank": 1,
+          "planted": false
+        },
+        {
+          "generic_name": "simvastatin",
+          "meddra_pt": "pain in extremity",
+          "scope_type": "global",
+          "scope_value": "all",
+          "rank": 2,
+          "planted": false
+        },
+        {
+          "generic_name": "ciprofloxacin",
+          "meddra_pt": "tendon rupture",
+          "scope_type": "global",
+          "scope_value": "all",
+          "rank": 3,
+          "planted": false
+        },
+        {
+          "generic_name": "aspirin",
+          "meddra_pt": "myocardial infarction",
+          "scope_type": "global",
+          "scope_value": "all",
+          "rank": 4,
+          "planted": false
+        },
+        {
+          "generic_name": "aspirin",
+          "meddra_pt": "myocardial infarction",
+          "scope_type": "region",
+          "scope_value": "Maharashtra",
+          "rank": 5,
+          "planted": true
+        },
+        {
+          "generic_name": "simvastatin",
+          "meddra_pt": "pain in extremity",
+          "scope_type": "sex",
+          "scope_value": "female",
+          "rank": 6,
+          "planted": true
+        },
+        {
+          "generic_name": "ibuprofen",
+          "meddra_pt": "gastrointestinal haemorrhage",
+          "scope_type": "age_group",
+          "scope_value": "40-59",
+          "rank": 7,
+          "planted": false
+        },
+        {
+          "generic_name": "ibuprofen",
+          "meddra_pt": "gastrointestinal haemorrhage",
+          "scope_type": "sex",
+          "scope_value": "male",
+          "rank": 8,
+          "planted": false
+        },
+        {
+          "generic_name": "lisinopril",
+          "meddra_pt": "chronic kidney disease",
+          "scope_type": "global",
+          "scope_value": "all",
+          "rank": 9,
+          "planted": false
+        },
+        {
+          "generic_name": "ibuprofen",
+          "meddra_pt": "gastrointestinal haemorrhage",
+          "scope_type": "region",
+          "scope_value": "Karnataka",
+          "rank": 10,
+          "planted": true
+        },
+        {
+          "generic_name": "aspirin",
+          "meddra_pt": "myocardial infarction",
+          "scope_type": "sex",
+          "scope_value": "male",
+          "rank": 11,
+          "planted": false
+        },
+        {
+          "generic_name": "ibuprofen",
+          "meddra_pt": "gastrointestinal haemorrhage",
+          "scope_type": "sex",
+          "scope_value": "female",
+          "rank": 12,
+          "planted": false
+        },
+        {
+          "generic_name": "ciprofloxacin",
+          "meddra_pt": "tendon rupture",
+          "scope_type": "sex",
+          "scope_value": "female",
+          "rank": 13,
+          "planted": false
+        },
+        {
+          "generic_name": "ciprofloxacin",
+          "meddra_pt": "tendon rupture",
+          "scope_type": "age_group",
+          "scope_value": "60+",
+          "rank": 14,
+          "planted": true
+        },
+        {
+          "generic_name": "ciprofloxacin",
+          "meddra_pt": "tendon rupture",
+          "scope_type": "sex",
+          "scope_value": "male",
+          "rank": 15,
+          "planted": false
+        },
+        {
+          "generic_name": "aspirin",
+          "meddra_pt": "myocardial infarction",
+          "scope_type": "sex",
+          "scope_value": "female",
+          "rank": 16,
+          "planted": false
+        },
+        {
+          "generic_name": "lisinopril",
+          "meddra_pt": "chronic kidney disease",
+          "scope_type": "age_group",
+          "scope_value": "18-39",
+          "rank": 17,
+          "planted": true
+        },
+        {
+          "generic_name": "aspirin",
+          "meddra_pt": "myocardial infarction",
+          "scope_type": "age_group",
+          "scope_value": "40-59",
+          "rank": 18,
+          "planted": false
+        },
+        {
+          "generic_name": "lisinopril",
+          "meddra_pt": "chronic kidney disease",
+          "scope_type": "sex",
+          "scope_value": "female",
+          "rank": 19,
+          "planted": false
+        },
+        {
+          "generic_name": "ibuprofen",
+          "meddra_pt": "gastrointestinal haemorrhage",
+          "scope_type": "age_group",
+          "scope_value": "18-39",
+          "rank": 20,
+          "planted": false
+        },
+        {
+          "generic_name": "simvastatin",
+          "meddra_pt": "pain in extremity",
+          "scope_type": "age_group",
+          "scope_value": "40-59",
+          "rank": 21,
+          "planted": false
+        },
+        {
+          "generic_name": "lisinopril",
+          "meddra_pt": "chronic kidney disease",
+          "scope_type": "sex",
+          "scope_value": "male",
+          "rank": 22,
+          "planted": false
+        },
+        {
+          "generic_name": "aspirin",
+          "meddra_pt": "myocardial infarction",
+          "scope_type": "age_group",
+          "scope_value": "18-39",
+          "rank": 23,
+          "planted": false
+        },
+        {
+          "generic_name": "simvastatin",
+          "meddra_pt": "pain in extremity",
+          "scope_type": "age_group",
+          "scope_value": "18-39",
+          "rank": 24,
+          "planted": false
+        },
+        {
+          "generic_name": "aspirin",
+          "meddra_pt": "myocardial infarction",
+          "scope_type": "age_group",
+          "scope_value": "60+",
+          "rank": 25,
+          "planted": false
+        }
+      ],
+      "textbook": [
+        {
+          "generic_name": "atorvastatin",
+          "meddra_pt": "myopathy",
+          "rank": 20,
+          "matched": true,
+          "ror_ci_low": 7.903640760059619,
+          "denominator": 425,
+          "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+          "source_url": "https://open-pv.org/reaction/myopathy/"
+        },
+        {
+          "generic_name": "lisinopril",
+          "meddra_pt": "cough",
+          "rank": 345,
+          "matched": true,
+          "ror_ci_low": 2.025131938532131,
+          "denominator": 1145,
+          "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+          "source_url": "https://open-pv.org/reaction/cough/"
+        },
+        {
+          "generic_name": "ibuprofen",
+          "meddra_pt": "gastrointestinal haemorrhage",
+          "rank": 186,
+          "matched": true,
+          "ror_ci_low": 2.410105268549859,
+          "denominator": 1122,
+          "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+          "source_url": "https://open-pv.org/reaction/gastrointestinal-haemorrhage/"
+        },
+        {
+          "generic_name": "metformin",
+          "meddra_pt": "lactic acidosis",
+          "rank": 3,
+          "matched": true,
+          "ror_ci_low": 69.45084183962999,
+          "denominator": 1040,
+          "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+          "source_url": "https://open-pv.org/reaction/lactic-acidosis/"
+        },
+        {
+          "generic_name": "ciprofloxacin",
+          "meddra_pt": "tendon rupture",
+          "rank": 5,
+          "matched": true,
+          "ror_ci_low": 24.681694065005974,
+          "denominator": 1003,
+          "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+          "source_url": "https://open-pv.org/reaction/tendon-rupture/"
+        }
+      ],
+      "textbook_detected": 5,
+      "textbook_evaluable": 5,
+      "truth_unit": "exact drug/PT/scope/value",
+      "source": "Seeded simulation; ranking uses adjusted then raw six-week emergence p-values."
+    },
+    "trained_at": "2026-12-03T00:00:00Z"
+  }
+]

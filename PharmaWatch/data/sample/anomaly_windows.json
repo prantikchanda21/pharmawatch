@@ -1,0 +1,210 @@
+{
+  "amoxicillin": {
+    "score": 0.4748632923537626,
+    "window_end": "2026-12-03",
+    "features": {
+      "report_count": 35,
+      "severe_share": 0.08571428571428572,
+      "older_share": 0.2,
+      "missing_age_share": 0.14285714285714285,
+      "unlisted_share": 0.7428571428571429,
+      "largest_region_share": 0.2571428571428571
+    },
+    "above_threshold": false
+  },
+  "aspirin": {
+    "score": 0.546975323819007,
+    "window_end": "2026-11-19",
+    "features": {
+      "report_count": 37,
+      "severe_share": 0.13513513513513514,
+      "older_share": 0.13513513513513514,
+      "missing_age_share": 0.13513513513513514,
+      "unlisted_share": 1.0,
+      "largest_region_share": 0.40540540540540543
+    },
+    "above_threshold": true
+  },
+  "atorvastatin": {
+    "score": 0.44854960226074725,
+    "window_end": "2026-11-05",
+    "features": {
+      "report_count": 38,
+      "severe_share": 0.18421052631578946,
+      "older_share": 0.15789473684210525,
+      "missing_age_share": 0.02631578947368421,
+      "unlisted_share": 0.868421052631579,
+      "largest_region_share": 0.18421052631578946
+    },
+    "above_threshold": false
+  },
+  "ciprofloxacin": {
+    "score": 0.5542741310907078,
+    "window_end": "2026-11-19",
+    "features": {
+      "report_count": 18,
+      "severe_share": 0.1111111111111111,
+      "older_share": 0.7777777777777778,
+      "missing_age_share": 0.05555555555555555,
+      "unlisted_share": 1.0,
+      "largest_region_share": 0.3333333333333333
+    },
+    "above_threshold": true
+  },
+  "diclofenac": {
+    "score": 0.49858688253762323,
+    "window_end": "2026-11-19",
+    "features": {
+      "report_count": 9,
+      "severe_share": 0.0,
+      "older_share": 0.4444444444444444,
+      "missing_age_share": 0.1111111111111111,
+      "unlisted_share": 1.0,
+      "largest_region_share": 0.3333333333333333
+    },
+    "above_threshold": false
+  },
+  "enalapril": {
+    "score": 0.4851648238763026,
+    "window_end": "2026-11-26",
+    "features": {
+      "report_count": 9,
+      "severe_share": 0.1111111111111111,
+      "older_share": 0.0,
+      "missing_age_share": 0.0,
+      "unlisted_share": 1.0,
+      "largest_region_share": 0.4444444444444444
+    },
+    "above_threshold": false
+  },
+  "ibuprofen": {
+    "score": 0.5322366561502596,
+    "window_end": "2026-11-05",
+    "features": {
+      "report_count": 54,
+      "severe_share": 0.2037037037037037,
+      "older_share": 0.2222222222222222,
+      "missing_age_share": 0.05555555555555555,
+      "unlisted_share": 0.9444444444444444,
+      "largest_region_share": 0.2962962962962963
+    },
+    "above_threshold": false
+  },
+  "levofloxacin": {
+    "score": 0.461000391865015,
+    "window_end": "2026-11-05",
+    "features": {
+      "report_count": 7,
+      "severe_share": 0.0,
+      "older_share": 0.5714285714285714,
+      "missing_age_share": 0.0,
+      "unlisted_share": 1.0,
+      "largest_region_share": 0.14285714285714285
+    },
+    "above_threshold": false
+  },
+  "levothyroxine": {
+    "score": 0.6090652154747564,
+    "window_end": "2026-10-29",
+    "features": {
+      "report_count": 9,
+      "severe_share": 0.0,
+      "older_share": 0.0,
+      "missing_age_share": 0.3333333333333333,
+      "unlisted_share": 0.3333333333333333,
+      "largest_region_share": 0.2222222222222222
+    },
+    "above_threshold": true
+  },
+  "lisinopril": {
+    "score": 0.4552045787852512,
+    "window_end": "2026-11-05",
+    "features": {
+      "report_count": 31,
+      "severe_share": 0.0,
+      "older_share": 0.0967741935483871,
+      "missing_age_share": 0.06451612903225806,
+      "unlisted_share": 0.8387096774193549,
+      "largest_region_share": 0.1935483870967742
+    },
+    "above_threshold": false
+  },
+  "metformin": {
+    "score": 0.5015128223314126,
+    "window_end": "2026-11-26",
+    "features": {
+      "report_count": 38,
+      "severe_share": 0.07894736842105263,
+      "older_share": 0.10526315789473684,
+      "missing_age_share": 0.10526315789473684,
+      "unlisted_share": 0.4473684210526316,
+      "largest_region_share": 0.15789473684210525
+    },
+    "above_threshold": false
+  },
+  "naproxen": {
+    "score": 0.5672312734504678,
+    "window_end": "2026-11-19",
+    "features": {
+      "report_count": 4,
+      "severe_share": 0.0,
+      "older_share": 0.25,
+      "missing_age_share": 0.25,
+      "unlisted_share": 0.75,
+      "largest_region_share": 0.5
+    },
+    "above_threshold": true
+  },
+  "omeprazole": {
+    "score": 0.4441165534262423,
+    "window_end": "2026-11-12",
+    "features": {
+      "report_count": 35,
+      "severe_share": 0.02857142857142857,
+      "older_share": 0.17142857142857143,
+      "missing_age_share": 0.05714285714285714,
+      "unlisted_share": 0.9142857142857143,
+      "largest_region_share": 0.11428571428571428
+    },
+    "above_threshold": false
+  },
+  "pantoprazole": {
+    "score": 0.4785420524736864,
+    "window_end": "2026-11-26",
+    "features": {
+      "report_count": 26,
+      "severe_share": 0.11538461538461539,
+      "older_share": 0.34615384615384615,
+      "missing_age_share": 0.038461538461538464,
+      "unlisted_share": 0.6538461538461539,
+      "largest_region_share": 0.3076923076923077
+    },
+    "above_threshold": false
+  },
+  "paracetamol": {
+    "score": 0.45765175750074366,
+    "window_end": "2026-12-03",
+    "features": {
+      "report_count": 46,
+      "severe_share": 0.021739130434782608,
+      "older_share": 0.2608695652173913,
+      "missing_age_share": 0.043478260869565216,
+      "unlisted_share": 1.0,
+      "largest_region_share": 0.15217391304347827
+    },
+    "above_threshold": false
+  },
+  "simvastatin": {
+    "score": 0.5053507212039593,
+    "window_end": "2026-11-19",
+    "features": {
+      "report_count": 16,
+      "severe_share": 0.1875,
+      "older_share": 0.1875,
+      "missing_age_share": 0.25,
+      "unlisted_share": 1.0,
+      "largest_region_share": 0.1875
+    },
+    "above_threshold": false
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "pair_precision_at_k": 1.0,
+  "recall": 1.0,
+  "precision_at_k": 0.2,
+  "k": 5,
+  "detected": 5,
+  "total": 5,
+  "eligible_cells": 2820,
+  "emerging_cells": 30,
+  "reports": 9000,
+  "ranked": [
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "scope_type": "global",
+      "scope_value": "all",
+      "rank": 1,
+      "planted": false
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "pain in extremity",
+      "scope_type": "global",
+      "scope_value": "all",
+      "rank": 2,
+      "planted": false
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "tendon rupture",
+      "scope_type": "global",
+      "scope_value": "all",
+      "rank": 3,
+      "planted": false
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "scope_type": "global",
+      "scope_value": "all",
+      "rank": 4,
+      "planted": false
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "scope_type": "region",
+      "scope_value": "Maharashtra",
+      "rank": 5,
+      "planted": true
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "pain in extremity",
+      "scope_type": "sex",
+      "scope_value": "female",
+      "rank": 6,
+      "planted": true
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "scope_type": "age_group",
+      "scope_value": "40-59",
+      "rank": 7,
+      "planted": false
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "scope_type": "sex",
+      "scope_value": "male",
+      "rank": 8,
+      "planted": false
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "chronic kidney disease",
+      "scope_type": "global",
+      "scope_value": "all",
+      "rank": 9,
+      "planted": false
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "scope_type": "region",
+      "scope_value": "Karnataka",
+      "rank": 10,
+      "planted": true
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "scope_type": "sex",
+      "scope_value": "male",
+      "rank": 11,
+      "planted": false
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "scope_type": "sex",
+      "scope_value": "female",
+      "rank": 12,
+      "planted": false
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "tendon rupture",
+      "scope_type": "sex",
+      "scope_value": "female",
+      "rank": 13,
+      "planted": false
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "tendon rupture",
+      "scope_type": "age_group",
+      "scope_value": "60+",
+      "rank": 14,
+      "planted": true
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "tendon rupture",
+      "scope_type": "sex",
+      "scope_value": "male",
+      "rank": 15,
+      "planted": false
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "scope_type": "sex",
+      "scope_value": "female",
+      "rank": 16,
+      "planted": false
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "chronic kidney disease",
+      "scope_type": "age_group",
+      "scope_value": "18-39",
+      "rank": 17,
+      "planted": true
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "scope_type": "age_group",
+      "scope_value": "40-59",
+      "rank": 18,
+      "planted": false
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "chronic kidney disease",
+      "scope_type": "sex",
+      "scope_value": "female",
+      "rank": 19,
+      "planted": false
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "scope_type": "age_group",
+      "scope_value": "18-39",
+      "rank": 20,
+      "planted": false
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "pain in extremity",
+      "scope_type": "age_group",
+      "scope_value": "40-59",
+      "rank": 21,
+      "planted": false
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "chronic kidney disease",
+      "scope_type": "sex",
+      "scope_value": "male",
+      "rank": 22,
+      "planted": false
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "scope_type": "age_group",
+      "scope_value": "18-39",
+      "rank": 23,
+      "planted": false
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "pain in extremity",
+      "scope_type": "age_group",
+      "scope_value": "18-39",
+      "rank": 24,
+      "planted": false
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "scope_type": "age_group",
+      "scope_value": "60+",
+      "rank": 25,
+      "planted": false
+    }
+  ],
+  "textbook": [
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "myopathy",
+      "rank": 20,
+      "matched": true,
+      "ror_ci_low": 7.903640760059619,
+      "denominator": 425,
+      "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+      "source_url": "https://open-pv.org/reaction/myopathy/"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "cough",
+      "rank": 345,
+      "matched": true,
+      "ror_ci_low": 2.025131938532131,
+      "denominator": 1145,
+      "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+      "source_url": "https://open-pv.org/reaction/cough/"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "rank": 186,
+      "matched": true,
+      "ror_ci_low": 2.410105268549859,
+      "denominator": 1122,
+      "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+      "source_url": "https://open-pv.org/reaction/gastrointestinal-haemorrhage/"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "lactic acidosis",
+      "rank": 3,
+      "matched": true,
+      "ror_ci_low": 69.45084183962999,
+      "denominator": 1040,
+      "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+      "source_url": "https://open-pv.org/reaction/lactic-acidosis/"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "tendon rupture",
+      "rank": 5,
+      "matched": true,
+      "ror_ci_low": 24.681694065005974,
+      "denominator": 1003,
+      "assessment": "Published PRR position among source drug terms for this reaction; aliases may overlap.",
+      "source_url": "https://open-pv.org/reaction/tendon-rupture/"
+    }
+  ],
+  "textbook_detected": 5,
+  "textbook_evaluable": 5,
+  "truth_unit": "exact drug/PT/scope/value",
+  "source": "Seeded simulation; ranking uses adjusted then raw six-week emergence p-values."
+}

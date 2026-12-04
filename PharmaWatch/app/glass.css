@@ -1,0 +1,494 @@
+/*
+ * Emerald glass theme — one theme for the whole site.
+ * Background: textured emerald foil (public/bg-emerald.jpg) behind a fixed
+ * contrast scrim. Content sits on frosted-glass panels with light text.
+ * Selectors are prefixed with `html.glass` so they outrank the page-level
+ * stylesheets (public-flow.css, analyst.css) that load after this file.
+ */
+html.glass {
+  /* Palette */
+  --g-text: #f3fbf7;
+  --g-soft: rgba(226, 246, 238, 0.82);
+  --g-faint: rgba(214, 240, 230, 0.62);
+  --g-mint: #a6f3d4;
+  --g-mint-strong: #7ee8c1;
+  --g-ink-on-mint: #04291f;
+  --g-amber: #ffd58a;
+  --g-glass: rgba(6, 42, 33, 0.46);
+  --g-glass-strong: rgba(5, 34, 27, 0.72);
+  --g-glass-soft: rgba(255, 255, 255, 0.07);
+  --g-glass-hover: rgba(255, 255, 255, 0.12);
+  --g-edge: rgba(255, 255, 255, 0.16);
+  --g-edge-strong: rgba(255, 255, 255, 0.28);
+  --g-solid: #0a3a2e;
+  --g-blur: blur(18px) saturate(150%);
+  --g-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.1) inset,
+    0 18px 40px -18px rgba(0, 0, 0, 0.55);
+  --g-radius: 18px;
+  --g-sans: 'Manrope Variable', Manrope, 'Segoe UI', system-ui, sans-serif;
+  --g-serif: 'Instrument Serif', Georgia, serif;
+
+  /* Map the three existing token sets onto the glass palette */
+  --bg: transparent;
+  --fg: var(--g-text);
+  --soft: var(--g-soft);
+  --edge: var(--g-edge);
+  --surface: var(--g-glass);
+  --brand: var(--g-mint);
+  color-scheme: dark;
+  background: #03271d;
+}
+html.glass :is(.pw-home, .pw-report, .pw-receipt) {
+  --pw-text: var(--g-text);
+  --pw-secondary: var(--g-soft);
+  --pw-paper: var(--g-glass);
+  --pw-back: var(--g-glass-soft);
+  --pw-edge: var(--g-edge);
+  --pw-ink: var(--g-mint);
+  --pw-pale: rgba(166, 243, 212, 0.13);
+}
+html.glass .pw-work {
+  --pw-teal: var(--g-mint);
+  --pw-cyan: #6fd9c6;
+  --pw-ink: var(--g-text);
+  --pw-muted: var(--g-soft);
+  --pw-border: var(--g-edge);
+  --pw-surface: var(--g-glass);
+  --pw-bg: var(--g-glass-soft);
+}
+
+/* ---------- Background ---------- */
+html.glass body {
+  min-height: 100vh;
+  font-family: var(--g-sans);
+  color: var(--g-text);
+  background: transparent;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+html.glass body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: #04281e url('/bg-emerald.jpg') center / cover no-repeat;
+}
+/* Scrim: calms the bright mint highlight (top right) so light text stays legible. */
+html.glass body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse 70% 60% at 85% 10%,
+      rgba(2, 30, 22, 0.42),
+      transparent 70%
+    ),
+    linear-gradient(180deg, rgba(1, 22, 16, 0.28), rgba(1, 22, 16, 0.38));
+}
+
+/* ---------- Typography ---------- */
+html.glass :is(h1, h2, h3, h4) {
+  font-family: var(--g-sans);
+  color: var(--g-text);
+  letter-spacing: -0.035em;
+  text-shadow: 0 1px 18px rgba(0, 0, 0, 0.18);
+}
+html.glass h1 {
+  font-weight: 750;
+}
+html.glass :is(h2, h3) {
+  font-weight: 700;
+}
+html.glass :is(p, li, td, dd, label, small, figcaption) {
+  color: inherit;
+}
+html.glass :is(.pw-help, .pw-head p, .pw-stepmeta, .pw-hint, .trace-axis) {
+  color: var(--g-soft);
+}
+html.glass .pw-home h1 em {
+  font-family: var(--g-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--g-mint);
+}
+html.glass :is(.pw-overline, .pw-line) {
+  color: var(--g-mint);
+}
+html.glass .pw-line {
+  background: var(--g-mint);
+}
+html.glass a {
+  color: var(--g-mint);
+}
+html.glass {
+  accent-color: var(--g-mint-strong);
+}
+html.glass :is(button, a, select, input, textarea, summary):focus-visible {
+  outline: 2px solid var(--g-mint);
+  outline-offset: 3px;
+}
+html.glass ::selection {
+  background: rgba(166, 243, 212, 0.35);
+  color: #fff;
+}
+html.glass :is(code, .pw-code) {
+  color: var(--g-mint);
+}
+
+/* ---------- Glass surfaces ---------- */
+html.glass
+  :is(
+    .site-head,
+    .panel,
+    .pw-card,
+    .pw-kpi,
+    .pw-filters,
+    .steps-grid article,
+    .observatory,
+    .home-kpis,
+    .demo-bar,
+    .pw-rail,
+    .pw-notice,
+    .pw-tour,
+    .loading-card
+  ) {
+  background: var(--g-glass);
+  border: 1px solid var(--g-edge);
+  box-shadow: var(--g-shadow);
+  backdrop-filter: var(--g-blur);
+  -webkit-backdrop-filter: var(--g-blur);
+}
+html.glass
+  :is(
+    .pw-card,
+    .pw-kpi,
+    .pw-filters,
+    .steps-grid article,
+    .observatory,
+    .panel
+  ) {
+  border-radius: var(--g-radius);
+}
+html.glass .home-kpis {
+  border-radius: var(--g-radius);
+  padding: 1.1rem 1.4rem;
+}
+html.glass .home-kpis > div {
+  border-color: var(--g-edge) !important;
+}
+html.glass :is(.home-kpis strong, .pw-kpi strong) {
+  color: var(--g-text);
+}
+html.glass :is(.home-kpis span, .home-kpis svg, .pw-kpi svg) {
+  color: var(--g-soft);
+}
+html.glass .pw-rail {
+  border-radius: var(--g-radius);
+  padding: 1rem;
+}
+html.glass .observatory {
+  background: var(--g-glass-strong);
+}
+html.glass .obs-tag {
+  background: rgba(166, 243, 212, 0.14);
+  color: var(--g-mint);
+}
+
+/* Header: sticky frosted bar */
+html.glass .site-head {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border: 0;
+  border-bottom: 1px solid var(--g-edge);
+  border-radius: 0;
+  background: rgba(3, 32, 25, 0.5);
+  box-shadow: 0 10px 30px -20px rgba(0, 0, 0, 0.6);
+}
+html.glass .wordmark {
+  color: var(--g-text);
+}
+html.glass .wordmark i {
+  width: 44px;
+  height: 44px;
+  margin-right: 10px;
+  padding: 3px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 6px 18px -8px rgba(0, 0, 0, 0.55);
+}
+html.glass .wordmark i img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+html.glass .site-nav a {
+  color: var(--g-soft);
+}
+html.glass .site-nav a:hover,
+html.glass .site-nav a[aria-current='page'] {
+  color: var(--g-text);
+}
+/* Nested backdrop blur is ignored inside the blurred header, so the open
+   mobile menu uses a near-opaque panel instead. */
+html.glass .site-nav.open {
+  background: rgba(3, 30, 23, 0.97);
+  border-bottom: 1px solid var(--g-edge);
+  box-shadow: 0 24px 40px -20px rgba(0, 0, 0, 0.7);
+}
+html.glass .icon-button {
+  color: var(--g-text);
+}
+html.glass .icon-button:hover {
+  background: var(--g-glass-hover);
+}
+html.glass .site-footer {
+  color: var(--g-soft);
+  border-top: 1px solid var(--g-edge);
+}
+html.glass .site-footer strong {
+  color: var(--g-text);
+}
+html.glass .skip-link:focus {
+  background: var(--g-solid);
+  color: var(--g-text);
+}
+
+/* Inner, lighter glass */
+html.glass
+  :is(
+    .pw-med,
+    .pw-selected,
+    .pw-badge,
+    .pw-pill,
+    .pw-empty,
+    .pw-highlight,
+    .pw-guide,
+    .pw-rank
+  ) {
+  background: var(--g-glass-soft);
+  border-color: var(--g-edge);
+  color: var(--g-text);
+}
+html.glass .pw-highlight {
+  border-left-color: var(--g-mint);
+}
+html.glass :is(.pw-chip, .pw-demo-pill, .pw-listed, .pw-option) {
+  background: rgba(166, 243, 212, 0.12);
+  border-color: rgba(166, 243, 212, 0.3);
+  color: var(--g-text);
+}
+html.glass .pw-option:hover,
+html.glass .pw-option[aria-pressed='true'] {
+  background: rgba(166, 243, 212, 0.22);
+}
+
+/* Warm callouts stay warm, but readable on dark glass */
+html.glass :is(.pw-urgent, .pw-unlisted, .pw-amber, .pw-problem) {
+  background: rgba(255, 196, 92, 0.14);
+  border-color: rgba(255, 213, 138, 0.42);
+  color: var(--g-amber);
+}
+html.glass .tag {
+  background: rgba(166, 243, 212, 0.14);
+  color: var(--g-mint);
+}
+
+/* ---------- Controls ---------- */
+html.glass
+  :is(
+    .pw-field input,
+    .pw-field select,
+    .pw-field textarea,
+    .pw-search,
+    .pw-work input,
+    .pw-work select,
+    .pw-work textarea,
+    .field
+  ) {
+  background: rgba(2, 26, 20, 0.42);
+  border: 1px solid var(--g-edge-strong);
+  color: var(--g-text);
+  border-radius: 12px;
+}
+html.glass .pw-search input {
+  color: var(--g-text);
+}
+html.glass :is(input, textarea)::placeholder {
+  color: var(--g-faint);
+}
+html.glass :is(.pw-field, .pw-work) :is(input, select, textarea):focus,
+html.glass .pw-search:focus-within {
+  border-color: var(--g-mint);
+  box-shadow: 0 0 0 3px rgba(166, 243, 212, 0.22);
+}
+html.glass select option {
+  background: var(--g-solid);
+  color: var(--g-text);
+}
+html.glass input[type='date']::-webkit-calendar-picker-indicator {
+  filter: invert(1) opacity(0.8);
+}
+html.glass :is(.pw-field input:disabled, .pw-field select:disabled) {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--g-faint);
+}
+/* Dropdowns need near-solid glass to stay readable over content */
+html.glass :is(.pw-picker ul, .pw-search ul) {
+  background: var(--g-glass-strong);
+  border: 1px solid var(--g-edge-strong);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.6);
+}
+html.glass .pw-picker li[aria-selected='true'],
+html.glass .pw-picker li:hover {
+  background: rgba(166, 243, 212, 0.16);
+}
+
+/* Buttons */
+html.glass :is(.pw-primary, .pw-work .pw-primary, .btn.primary, .nav-report) {
+  background: linear-gradient(180deg, #b8f7de, var(--g-mint-strong));
+  color: var(--g-ink-on-mint) !important;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  font-weight: 700;
+  box-shadow: 0 8px 22px -10px rgba(126, 232, 193, 0.7);
+}
+html.glass :is(.pw-primary, .btn.primary, .nav-report):hover {
+  background: linear-gradient(180deg, #cbfae7, #95eecb);
+}
+html.glass :is(.pw-primary, .nav-report) svg {
+  color: var(--g-ink-on-mint);
+}
+html.glass
+  :is(
+    .pw-secondary,
+    .pw-iconbtn,
+    .pw-work button:not(.pw-primary),
+    .pw-work a.pw-action
+  ) {
+  background: var(--g-glass-soft);
+  border: 1px solid var(--g-edge-strong);
+  color: var(--g-text);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+html.glass
+  :is(
+    .pw-secondary,
+    .pw-iconbtn,
+    .pw-work button:not(.pw-primary),
+    .pw-work a.pw-action
+  ):hover {
+  background: var(--g-glass-hover);
+}
+html.glass .pw-switch {
+  background: rgba(255, 255, 255, 0.2);
+}
+html.glass .pw-switch[aria-checked='true'] {
+  background: var(--g-mint-strong);
+}
+html.glass .pw-switch span {
+  background: #fff;
+}
+
+/* Report wizard rail & progress */
+html.glass .pw-rail li button {
+  color: var(--g-soft);
+}
+html.glass .pw-rail li.current button {
+  color: var(--g-text);
+}
+html.glass .pw-rail li span {
+  border-color: var(--g-edge-strong);
+  color: var(--g-text);
+}
+html.glass .pw-rail li.current span {
+  background: var(--g-mint-strong);
+  color: var(--g-ink-on-mint);
+  border-color: transparent;
+}
+html.glass .pw-rail li.done span {
+  background: rgba(166, 243, 212, 0.2);
+  color: var(--g-mint);
+}
+html.glass .pw-progress {
+  background: rgba(255, 255, 255, 0.14);
+}
+html.glass .pw-progress i {
+  background: var(--g-mint-strong);
+}
+
+/* ---------- Data display ---------- */
+html.glass :is(.pw-table, table) {
+  color: var(--g-text);
+}
+html.glass :is(.pw-table, table) :is(th, td) {
+  border-color: var(--g-edge) !important;
+}
+html.glass :is(.pw-table, table) th {
+  color: var(--g-soft);
+}
+html.glass .pw-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+html.glass .pw-skeleton,
+html.glass :is(.loading-line) {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.16),
+    rgba(255, 255, 255, 0.06)
+  );
+  background-size: 200% 100%;
+}
+html.glass .pw-map path {
+  stroke: rgba(3, 30, 23, 0.7);
+}
+html.glass .recharts-cartesian-grid line {
+  stroke: rgba(255, 255, 255, 0.12);
+}
+html.glass .recharts-text {
+  fill: var(--g-soft);
+}
+html.glass .recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: var(--g-solid) !important;
+  border-color: var(--g-edge-strong) !important;
+  border-radius: 10px;
+}
+html.glass details > summary {
+  color: var(--g-text);
+}
+
+/* Browsers without backdrop-filter get a denser panel instead of blur. */
+@supports not (
+  (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))
+) {
+  html.glass {
+    --g-glass: rgba(5, 36, 28, 0.86);
+    --g-glass-strong: rgba(4, 30, 23, 0.95);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  html.glass {
+    --g-glass: rgba(5, 36, 28, 0.9);
+    --g-glass-strong: rgba(4, 30, 23, 0.96);
+  }
+}
+@media (max-width: 720px) {
+  html.glass {
+    --g-radius: 14px;
+  }
+  /* Lighter blur on phones keeps scrolling smooth. */
+  html.glass :is(.pw-card, .pw-kpi, .steps-grid article) {
+    backdrop-filter: blur(12px) saturate(140%);
+    -webkit-backdrop-filter: blur(12px) saturate(140%);
+  }
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "city": "Visakhapatnam",
+    "lat": 17.7,
+    "lng": 83.2,
+    "weight": 35
+  },
+  {
+    "state": "Andhra Pradesh",
+    "city": "Vijayawada",
+    "lat": 16.5,
+    "lng": 80.6,
+    "weight": 18
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "city": "Itanagar",
+    "lat": 27.1,
+    "lng": 93.6,
+    "weight": 2
+  },
+  {
+    "state": "Assam",
+    "city": "Guwahati",
+    "lat": 26.1,
+    "lng": 91.7,
+    "weight": 24
+  },
+  {
+    "state": "Bihar",
+    "city": "Patna",
+    "lat": 25.6,
+    "lng": 85.1,
+    "weight": 65
+  },
+  {
+    "state": "Chhattisgarh",
+    "city": "Raipur",
+    "lat": 21.2,
+    "lng": 81.6,
+    "weight": 18
+  },
+  {
+    "state": "Goa",
+    "city": "Panaji",
+    "lat": 15.5,
+    "lng": 73.8,
+    "weight": 4
+  },
+  {
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "lat": 23.0,
+    "lng": 72.6,
+    "weight": 49
+  },
+  {
+    "state": "Gujarat",
+    "city": "Surat",
+    "lat": 21.2,
+    "lng": 72.8,
+    "weight": 28
+  },
+  {
+    "state": "Haryana",
+    "city": "Gurugram",
+    "lat": 28.5,
+    "lng": 77.0,
+    "weight": 24
+  },
+  {
+    "state": "Himachal Pradesh",
+    "city": "Shimla",
+    "lat": 31.1,
+    "lng": 77.2,
+    "weight": 6
+  },
+  {
+    "state": "Jharkhand",
+    "city": "Ranchi",
+    "lat": 23.3,
+    "lng": 85.3,
+    "weight": 23
+  },
+  {
+    "state": "Karnataka",
+    "city": "Bengaluru",
+    "lat": 13.0,
+    "lng": 77.6,
+    "weight": 57
+  },
+  {
+    "state": "Karnataka",
+    "city": "Mysuru",
+    "lat": 12.3,
+    "lng": 76.6,
+    "weight": 13
+  },
+  {
+    "state": "Kerala",
+    "city": "Kochi",
+    "lat": 10.0,
+    "lng": 76.3,
+    "weight": 21
+  },
+  {
+    "state": "Kerala",
+    "city": "Thiruvananthapuram",
+    "lat": 8.5,
+    "lng": 77.0,
+    "weight": 15
+  },
+  {
+    "state": "Madhya Pradesh",
+    "city": "Indore",
+    "lat": 22.7,
+    "lng": 75.9,
+    "weight": 37
+  },
+  {
+    "state": "Madhya Pradesh",
+    "city": "Bhopal",
+    "lat": 23.3,
+    "lng": 77.4,
+    "weight": 28
+  },
+  {
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "lat": 19.1,
+    "lng": 72.9,
+    "weight": 62
+  },
+  {
+    "state": "Maharashtra",
+    "city": "Pune",
+    "lat": 18.5,
+    "lng": 73.9,
+    "weight": 36
+  },
+  {
+    "state": "Maharashtra",
+    "city": "Nagpur",
+    "lat": 21.1,
+    "lng": 79.1,
+    "weight": 18
+  },
+  {
+    "state": "Manipur",
+    "city": "Imphal",
+    "lat": 24.8,
+    "lng": 93.9,
+    "weight": 3
+  },
+  {
+    "state": "Meghalaya",
+    "city": "Shillong",
+    "lat": 25.6,
+    "lng": 91.9,
+    "weight": 4
+  },
+  {
+    "state": "Mizoram",
+    "city": "Aizawl",
+    "lat": 23.7,
+    "lng": 92.7,
+    "weight": 2
+  },
+  {
+    "state": "Nagaland",
+    "city": "Kohima",
+    "lat": 25.7,
+    "lng": 94.1,
+    "weight": 2
+  },
+  {
+    "state": "Odisha",
+    "city": "Bhubaneswar",
+    "lat": 20.3,
+    "lng": 85.8,
+    "weight": 31
+  },
+  {
+    "state": "Punjab",
+    "city": "Ludhiana",
+    "lat": 30.9,
+    "lng": 75.9,
+    "weight": 24
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "lat": 26.9,
+    "lng": 75.8,
+    "weight": 48
+  },
+  {
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "lat": 26.3,
+    "lng": 73.0,
+    "weight": 17
+  },
+  {
+    "state": "Sikkim",
+    "city": "Gangtok",
+    "lat": 27.3,
+    "lng": 88.6,
+    "weight": 1
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "lat": 13.1,
+    "lng": 80.3,
+    "weight": 52
+  },
+  {
+    "state": "Tamil Nadu",
+    "city": "Coimbatore",
+    "lat": 11.0,
+    "lng": 77.0,
+    "weight": 23
+  },
+  {
+    "state": "Telangana",
+    "city": "Hyderabad",
+    "lat": 17.4,
+    "lng": 78.5,
+    "weight": 45
+  },
+  {
+    "state": "Tripura",
+    "city": "Agartala",
+    "lat": 23.8,
+    "lng": 91.3,
+    "weight": 4
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "lat": 26.8,
+    "lng": 80.9,
+    "weight": 64
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Kanpur",
+    "lat": 26.4,
+    "lng": 80.3,
+    "weight": 40
+  },
+  {
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "lat": 25.3,
+    "lng": 83.0,
+    "weight": 34
+  },
+  {
+    "state": "Uttarakhand",
+    "city": "Dehradun",
+    "lat": 30.3,
+    "lng": 78.0,
+    "weight": 11
+  },
+  {
+    "state": "West Bengal",
+    "city": "Kolkata",
+    "lat": 22.6,
+    "lng": 88.4,
+    "weight": 65
+  },
+  {
+    "state": "West Bengal",
+    "city": "Siliguri",
+    "lat": 26.7,
+    "lng": 88.4,
+    "weight": 12
+  },
+  {
+    "state": "Andaman and Nicobar Islands",
+    "city": "Sri Vijaya Puram",
+    "lat": 11.7,
+    "lng": 92.7,
+    "weight": 1
+  },
+  {
+    "state": "Chandigarh",
+    "city": "Chandigarh",
+    "lat": 30.7,
+    "lng": 76.8,
+    "weight": 3
+  },
+  {
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "city": "Daman",
+    "lat": 20.4,
+    "lng": 72.8,
+    "weight": 1
+  },
+  {
+    "state": "Delhi",
+    "city": "New Delhi",
+    "lat": 28.6,
+    "lng": 77.2,
+    "weight": 30
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "city": "Srinagar",
+    "lat": 34.1,
+    "lng": 74.8,
+    "weight": 8
+  },
+  {
+    "state": "Ladakh",
+    "city": "Leh",
+    "lat": 34.2,
+    "lng": 77.6,
+    "weight": 1
+  },
+  {
+    "state": "Lakshadweep",
+    "city": "Kavaratti",
+    "lat": 10.6,
+    "lng": 72.6,
+    "weight": 1
+  },
+  {
+    "state": "Puducherry",
+    "city": "Puducherry",
+    "lat": 11.9,
+    "lng": 79.8,
+    "weight": 3
+  }
+]

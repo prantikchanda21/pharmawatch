@@ -1,0 +1,52 @@
+{
+  "seed": 731,
+  "as_of": "2026-12-03",
+  "count": 9000,
+  "signals": [
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "scope_type": "region",
+      "scope_value": "Karnataka",
+      "start": "2026-10-23",
+      "end": "2026-12-03",
+      "injected_reports": 72
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "tendon rupture",
+      "scope_type": "age_group",
+      "scope_value": "60+",
+      "start": "2026-10-23",
+      "end": "2026-12-03",
+      "injected_reports": 72
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "scope_type": "region",
+      "scope_value": "Maharashtra",
+      "start": "2026-10-23",
+      "end": "2026-12-03",
+      "injected_reports": 72
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "pain in extremity",
+      "scope_type": "sex",
+      "scope_value": "female",
+      "start": "2026-10-23",
+      "end": "2026-12-03",
+      "injected_reports": 72
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "chronic kidney disease",
+      "scope_type": "age_group",
+      "scope_value": "18-39",
+      "start": "2026-10-23",
+      "end": "2026-12-03",
+      "injected_reports": 72
+    }
+  ]
+}

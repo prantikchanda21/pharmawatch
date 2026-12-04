@@ -1,0 +1,26 @@
+name: Verify PharmaWatch
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: {POSTGRES_PASSWORD: qa, POSTGRES_DB: pharma}
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:qa@localhost:5432/pharma
+      NEXT_PUBLIC_APP_URL: http://localhost:3000
+      ADMIN_PASSWORD: local-ci-ephemeral-analyst
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - run: npm ci
+      - run: npm run lint && npm run typecheck && npm test
+      - run: npm run db:migrate && npm run data:sample
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - run: (npm run start &) && sleep 5 && npm run test:smoke -- http://localhost:3000 local-ci-ephemeral-analyst

@@ -1,0 +1,47 @@
+[
+  {
+    "generic_name": "atorvastatin",
+    "meddra_pt": "myopathy",
+    "rank": 20,
+    "denominator": 425,
+    "a_count": 791,
+    "snapshot_date": "2026-09-14",
+    "url": "https://open-pv.org/reaction/myopathy/"
+  },
+  {
+    "generic_name": "lisinopril",
+    "meddra_pt": "cough",
+    "rank": 345,
+    "denominator": 1145,
+    "a_count": 8164,
+    "snapshot_date": "2026-09-14",
+    "url": "https://open-pv.org/reaction/cough/"
+  },
+  {
+    "generic_name": "ibuprofen",
+    "meddra_pt": "gastrointestinal haemorrhage",
+    "rank": 186,
+    "denominator": 1122,
+    "a_count": 2645,
+    "snapshot_date": "2026-09-14",
+    "url": "https://open-pv.org/reaction/gastrointestinal-haemorrhage/"
+  },
+  {
+    "generic_name": "metformin",
+    "meddra_pt": "lactic acidosis",
+    "rank": 3,
+    "denominator": 1040,
+    "a_count": 17141,
+    "snapshot_date": "2026-09-14",
+    "url": "https://open-pv.org/reaction/lactic-acidosis/"
+  },
+  {
+    "generic_name": "ciprofloxacin",
+    "meddra_pt": "tendon rupture",
+    "rank": 5,
+    "denominator": 1003,
+    "a_count": 1254,
+    "snapshot_date": "2026-09-14",
+    "url": "https://open-pv.org/reaction/tendon-rupture/"
+  }
+]

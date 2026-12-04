@@ -1,0 +1,14 @@
+{
+  "pvpi": {
+    "name": "Pharmacovigilance Programme of India",
+    "phone": "1800-180-3024",
+    "app": "ADR PvPI 2.0",
+    "url": "https://ipc.gov.in/PvPI/adr.html",
+    "appSource": "https://ipc.gov.in/images/PvPI_Profile_-_19.9.2025.pdf",
+    "availability": "ADR reporting assistance on working days, 9:00 AM to 5:30 PM"
+  },
+  "medwatch": {
+    "name": "FDA MedWatch",
+    "url": "https://www.fda.gov/safety/medwatch-fda-safety-information-and-adverse-event-reporting-program"
+  }
+}

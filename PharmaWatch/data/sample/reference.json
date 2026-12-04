@@ -1,0 +1,3874 @@
+{
+  "drugs": [
+    {
+      "generic_name": "metformin",
+      "atc_class": "A10BA02"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "atc_class": "C10AA05"
+    },
+    {
+      "generic_name": "lisinopril",
+      "atc_class": "C09AA03"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "atc_class": "J01MA02"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "atc_class": "M01AE01"
+    },
+    {
+      "generic_name": "paracetamol",
+      "atc_class": "N02BE01"
+    },
+    {
+      "generic_name": "aspirin",
+      "atc_class": "B01AC06"
+    },
+    {
+      "generic_name": "omeprazole",
+      "atc_class": "A02BC01"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "atc_class": "A02BC02"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "atc_class": "J01CA04"
+    },
+    {
+      "generic_name": "simvastatin",
+      "atc_class": "C10AA01"
+    },
+    {
+      "generic_name": "naproxen",
+      "atc_class": "M01AE02"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "atc_class": "J01MA12"
+    },
+    {
+      "generic_name": "enalapril",
+      "atc_class": "C09AA02"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "atc_class": "H03AA01"
+    },
+    {
+      "generic_name": "diclofenac",
+      "atc_class": "M01AB05"
+    }
+  ],
+  "known_effects": [
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "lactic acidosis",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "vitamin b12 deficiency",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "hypoglycaemia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "diarrhoea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "nausea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "vomiting",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "flatulence",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "asthenia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "dyspepsia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "abdominal discomfort",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "headache",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "myopathy",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "rhabdomyolysis",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "nasopharyngitis",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "arthralgia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "diarrhoea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "pain in extremity",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "urinary tract infection",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "headache",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "dizziness",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "cough",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "hypotension",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "chest pain",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "photophobia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "nausea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "keratitis",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "visual acuity reduced",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "rash",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "urticaria",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "erythema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "blister",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "wheezing",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "face oedema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastric haemorrhage",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "erythema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "blister",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "rash",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "liver injury",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "urticaria",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "face oedema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "wheezing",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "shock",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "gastric haemorrhage",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "reye's syndrome",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "rash",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "blister",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "erythema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "diarrhoea",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "arthralgia",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "headache",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "diarrhoea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "nausea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "abdominal pain",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "vomiting",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "flatulence",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "dizziness",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "arthralgia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "hypomagnesaemia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "diarrhoea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "rash",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "vomiting",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "nausea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "anaphylactic reaction",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "myopathy",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "rhabdomyolysis",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "upper respiratory tract infection",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "headache",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "abdominal pain",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "constipation",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "nausea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "hypertension",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "cardiac failure",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "dyspepsia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "abdominal pain",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "nausea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "headache",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "rash",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "ecchymosis",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "tendon rupture",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "tendonitis",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "nausea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "headache",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "diarrhoea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "insomnia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "constipation",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "dizziness",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "angioedema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "laryngeal oedema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "fatigue",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "pyrexia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "headache",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "anxiety",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "insomnia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "palpitations",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "tachycardia",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "dyspnoea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "diarrhoea",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "vomiting",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "rash",
+      "source": "label",
+      "label_section": "adverse_reactions",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "urticaria",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "wheezing",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "erythema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "blister",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "face oedema",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "shock",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "rash",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "gastric haemorrhage",
+      "source": "label",
+      "label_section": "warnings",
+      "frequency_text": null,
+      "frequency_low": null,
+      "frequency_high": null,
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "nausea",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "6.5\u201325.5%",
+      "frequency_low": 0.065,
+      "frequency_high": 0.255,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "vomiting",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "3.45\u201325.5%",
+      "frequency_low": 0.0345,
+      "frequency_high": 0.255,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "hypoglycaemia",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "13.7%",
+      "frequency_low": 0.13699999999999998,
+      "frequency_high": 0.13699999999999998,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "flatulence",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "12.1%",
+      "frequency_low": 0.121,
+      "frequency_high": 0.121,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "asthenia",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "9.2%",
+      "frequency_low": 0.092,
+      "frequency_high": 0.092,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "dyspepsia",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "4.2\u201312.5%",
+      "frequency_low": 0.042,
+      "frequency_high": 0.125,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "abdominal discomfort",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "6.4%",
+      "frequency_low": 0.064,
+      "frequency_high": 0.064,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "headache",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "4.7\u20135.7%",
+      "frequency_low": 0.047,
+      "frequency_high": 0.057,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "constipation",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "2.87\u20135.02%",
+      "frequency_low": 0.0287,
+      "frequency_high": 0.050199999999999995,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "abdominal pain",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "4.02\u20137.39%",
+      "frequency_low": 0.04019999999999999,
+      "frequency_high": 0.0739,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "rhinitis",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "4.2\u20135.6%",
+      "frequency_low": 0.042,
+      "frequency_high": 0.055999999999999994,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "dysgeusia",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "3%",
+      "frequency_low": 0.03,
+      "frequency_high": 0.03,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "abdominal distension",
+      "source": "sider",
+      "label_section": "SIDER reported drug-arm label frequencies; range across source records",
+      "frequency_text": "0.575\u20137.89%",
+      "frequency_low": 0.00575,
+      "frequency_high": 0.0789,
+      "url": "https://i2b.us/wp-content/uploads/2021/03/Zhang-OffLabel1pdf-1.pdf#page=12"
+    }
+  ],
+  "faers_background": [
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "nausea",
+      "a_count": 29726,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "diarrhoea",
+      "a_count": 27711,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "blood glucose increased",
+      "a_count": 27485,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "drug ineffective",
+      "a_count": 22419,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "fatigue",
+      "a_count": 21185,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "vomiting",
+      "a_count": 19222,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "acute kidney injury",
+      "a_count": 17807,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "weight decreased",
+      "a_count": 17362,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "dyspnoea",
+      "a_count": 16472,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "dizziness",
+      "a_count": 15629,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "off label use",
+      "a_count": 15260,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "headache",
+      "a_count": 14885,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "pain",
+      "a_count": 14067,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "asthenia",
+      "a_count": 13238,
+      "drug_total": 433189,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "fatigue",
+      "a_count": 14183,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "drug ineffective",
+      "a_count": 13169,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "nausea",
+      "a_count": 12755,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "dyspnoea",
+      "a_count": 11359,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "diarrhoea",
+      "a_count": 11341,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "type 2 diabetes mellitus",
+      "a_count": 11272,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "pain",
+      "a_count": 10279,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "dizziness",
+      "a_count": 10018,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "myalgia",
+      "a_count": 9962,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "headache",
+      "a_count": 9951,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "asthenia",
+      "a_count": 9052,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "arthralgia",
+      "a_count": 8684,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "pain in extremity",
+      "a_count": 8315,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "fall",
+      "a_count": 8039,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "death",
+      "a_count": 7669,
+      "drug_total": 246648,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "fatigue",
+      "a_count": 20204,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "nausea",
+      "a_count": 18870,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "drug ineffective",
+      "a_count": 17902,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "diarrhoea",
+      "a_count": 17559,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "dyspnoea",
+      "a_count": 14208,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "pain",
+      "a_count": 13886,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "dizziness",
+      "a_count": 13793,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "headache",
+      "a_count": 13189,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "vomiting",
+      "a_count": 11152,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "asthenia",
+      "a_count": 11147,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "off label use",
+      "a_count": 10968,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "arthralgia",
+      "a_count": 9761,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "acute kidney injury",
+      "a_count": 9609,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "fall",
+      "a_count": 9299,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "chronic kidney disease",
+      "a_count": 9191,
+      "drug_total": 310210,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "drug hypersensitivity",
+      "a_count": 6156,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "pain",
+      "a_count": 6092,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "fatigue",
+      "a_count": 6029,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "diarrhoea",
+      "a_count": 5837,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "nausea",
+      "a_count": 5836,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "arthralgia",
+      "a_count": 5546,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "drug ineffective",
+      "a_count": 5086,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "acute kidney injury",
+      "a_count": 4721,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "dyspnoea",
+      "a_count": 4650,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "off label use",
+      "a_count": 4565,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "chronic kidney disease",
+      "a_count": 4553,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "vomiting",
+      "a_count": 4350,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "pyrexia",
+      "a_count": 4242,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "anxiety",
+      "a_count": 4167,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "headache",
+      "a_count": 4070,
+      "drug_total": 95823,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "drug ineffective",
+      "a_count": 27091,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "pain",
+      "a_count": 19276,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "fatigue",
+      "a_count": 18497,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "nausea",
+      "a_count": 17968,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "headache",
+      "a_count": 16343,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "arthralgia",
+      "a_count": 13263,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "dyspnoea",
+      "a_count": 12938,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "vomiting",
+      "a_count": 12848,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "diarrhoea",
+      "a_count": 12545,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "dizziness",
+      "a_count": 11270,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "rash",
+      "a_count": 10996,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "off label use",
+      "a_count": 10850,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "pruritus",
+      "a_count": 9753,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "pyrexia",
+      "a_count": 9682,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "product use in unapproved indication",
+      "a_count": 8509,
+      "drug_total": 279646,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "drug ineffective",
+      "a_count": 51452,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "pain",
+      "a_count": 48859,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "fatigue",
+      "a_count": 44901,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "nausea",
+      "a_count": 40981,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "overdose",
+      "a_count": 40495,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "drug dependence",
+      "a_count": 39159,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "off label use",
+      "a_count": 38608,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "headache",
+      "a_count": 37902,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "death",
+      "a_count": 36205,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "diarrhoea",
+      "a_count": 31600,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "dyspnoea",
+      "a_count": 30113,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "toxicity to various agents",
+      "a_count": 27574,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "vomiting",
+      "a_count": 27448,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "arthralgia",
+      "a_count": 27371,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "paracetamol",
+      "meddra_pt": "dizziness",
+      "a_count": 23961,
+      "drug_total": 668257,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "fatigue",
+      "a_count": 33493,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "nausea",
+      "a_count": 28432,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "dyspnoea",
+      "a_count": 28264,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "diarrhoea",
+      "a_count": 27593,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "drug ineffective",
+      "a_count": 26529,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "dizziness",
+      "a_count": 23615,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "headache",
+      "a_count": 21369,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "off label use",
+      "a_count": 19975,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "asthenia",
+      "a_count": 19578,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "fall",
+      "a_count": 19364,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "pain",
+      "a_count": 19174,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "vomiting",
+      "a_count": 16810,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "pneumonia",
+      "a_count": 16422,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "death",
+      "a_count": 15412,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "aspirin",
+      "meddra_pt": "myocardial infarction",
+      "a_count": 15287,
+      "drug_total": 552502,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "chronic kidney disease",
+      "a_count": 36790,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "nausea",
+      "a_count": 26698,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "fatigue",
+      "a_count": 25830,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "diarrhoea",
+      "a_count": 25260,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "acute kidney injury",
+      "a_count": 23856,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "drug ineffective",
+      "a_count": 22891,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "dyspnoea",
+      "a_count": 20802,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "pain",
+      "a_count": 20184,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "headache",
+      "a_count": 19139,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "renal failure",
+      "a_count": 18187,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "vomiting",
+      "a_count": 17165,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "dizziness",
+      "a_count": 16933,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "off label use",
+      "a_count": 15962,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "malaise",
+      "a_count": 13912,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "omeprazole",
+      "meddra_pt": "asthenia",
+      "a_count": 13898,
+      "drug_total": 442295,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "chronic kidney disease",
+      "a_count": 29228,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "fatigue",
+      "a_count": 24133,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "nausea",
+      "a_count": 22125,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "acute kidney injury",
+      "a_count": 21212,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "diarrhoea",
+      "a_count": 20634,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "dyspnoea",
+      "a_count": 20215,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "drug ineffective",
+      "a_count": 19797,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "off label use",
+      "a_count": 19763,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "pain",
+      "a_count": 18911,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "headache",
+      "a_count": 15875,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "vomiting",
+      "a_count": 15203,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "renal failure",
+      "a_count": 14704,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "arthralgia",
+      "a_count": 13879,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "asthenia",
+      "a_count": 13740,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "meddra_pt": "dizziness",
+      "a_count": 13151,
+      "drug_total": 323516,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "diarrhoea",
+      "a_count": 5922,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "drug hypersensitivity",
+      "a_count": 5451,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "nausea",
+      "a_count": 5090,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "acute kidney injury",
+      "a_count": 4946,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "chronic kidney disease",
+      "a_count": 4933,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "dyspnoea",
+      "a_count": 4922,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "rash",
+      "a_count": 4573,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "fatigue",
+      "a_count": 4470,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "pain",
+      "a_count": 4464,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "vomiting",
+      "a_count": 4018,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "pyrexia",
+      "a_count": 3989,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "drug ineffective",
+      "a_count": 3835,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "off label use",
+      "a_count": 3715,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "headache",
+      "a_count": 3700,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "meddra_pt": "pruritus",
+      "a_count": 3652,
+      "drug_total": 99954,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "fatigue",
+      "a_count": 14379,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "nausea",
+      "a_count": 13968,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "dyspnoea",
+      "a_count": 13096,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "diarrhoea",
+      "a_count": 12441,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "drug ineffective",
+      "a_count": 12199,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "dizziness",
+      "a_count": 11725,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "pain",
+      "a_count": 9755,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "asthenia",
+      "a_count": 9738,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "fall",
+      "a_count": 9657,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "headache",
+      "a_count": 9408,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "myalgia",
+      "a_count": 9002,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "vomiting",
+      "a_count": 8586,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "arthralgia",
+      "a_count": 8099,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "malaise",
+      "a_count": 7987,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "simvastatin",
+      "meddra_pt": "pain in extremity",
+      "a_count": 7474,
+      "drug_total": 261343,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "drug ineffective",
+      "a_count": 22269,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "pain",
+      "a_count": 13163,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "fatigue",
+      "a_count": 12787,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "nausea",
+      "a_count": 11938,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "arthralgia",
+      "a_count": 10874,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "headache",
+      "a_count": 10271,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "diarrhoea",
+      "a_count": 9611,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "off label use",
+      "a_count": 9340,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "dizziness",
+      "a_count": 8910,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "dyspnoea",
+      "a_count": 8629,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "vomiting",
+      "a_count": 8049,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "rash",
+      "a_count": 7669,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "malaise",
+      "a_count": 7145,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "product use issue",
+      "a_count": 6804,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "naproxen",
+      "meddra_pt": "pain in extremity",
+      "a_count": 6750,
+      "drug_total": 162985,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "off label use",
+      "a_count": 3209,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "drug ineffective",
+      "a_count": 3030,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "dyspnoea",
+      "a_count": 3009,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "pneumonia",
+      "a_count": 2906,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "nausea",
+      "a_count": 2850,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "pyrexia",
+      "a_count": 2759,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "fatigue",
+      "a_count": 2713,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "acute kidney injury",
+      "a_count": 2610,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "diarrhoea",
+      "a_count": 2518,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "pain",
+      "a_count": 2450,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "chronic kidney disease",
+      "a_count": 2288,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "arthralgia",
+      "a_count": 2271,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "pain in extremity",
+      "a_count": 1933,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "vomiting",
+      "a_count": 1911,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "death",
+      "a_count": 1809,
+      "drug_total": 59037,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "diarrhoea",
+      "a_count": 3149,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "nausea",
+      "a_count": 3016,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "dyspnoea",
+      "a_count": 3015,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "drug ineffective",
+      "a_count": 2874,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "fatigue",
+      "a_count": 2686,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "dizziness",
+      "a_count": 2544,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "drug interaction",
+      "a_count": 2445,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "vomiting",
+      "a_count": 2235,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "acute kidney injury",
+      "a_count": 2126,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "pain",
+      "a_count": 2125,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "headache",
+      "a_count": 2087,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "asthenia",
+      "a_count": 2000,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "hypertension",
+      "a_count": 1978,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "hypotension",
+      "a_count": 1898,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "enalapril",
+      "meddra_pt": "malaise",
+      "a_count": 1863,
+      "drug_total": 61026,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "fatigue",
+      "a_count": 26242,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "nausea",
+      "a_count": 22330,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "drug ineffective",
+      "a_count": 20826,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "headache",
+      "a_count": 19110,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "diarrhoea",
+      "a_count": 18462,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "dyspnoea",
+      "a_count": 16478,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "pain",
+      "a_count": 16159,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "dizziness",
+      "a_count": 15621,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "asthenia",
+      "a_count": 13355,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "off label use",
+      "a_count": 13187,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "arthralgia",
+      "a_count": 13170,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "malaise",
+      "a_count": 12288,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "vomiting",
+      "a_count": 11800,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "fall",
+      "a_count": 11639,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "meddra_pt": "weight decreased",
+      "a_count": 9923,
+      "drug_total": 308712,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "drug ineffective",
+      "a_count": 31970,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "pain",
+      "a_count": 16025,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "fatigue",
+      "a_count": 14050,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "off label use",
+      "a_count": 13760,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "product use in unapproved indication",
+      "a_count": 13476,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "arthralgia",
+      "a_count": 11415,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "rash",
+      "a_count": 10976,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "rheumatoid arthritis",
+      "a_count": 10764,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "nausea",
+      "a_count": 9824,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "abdominal discomfort",
+      "a_count": 9734,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "product use issue",
+      "a_count": 9438,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "joint swelling",
+      "a_count": 9032,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "headache",
+      "a_count": 8978,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "alopecia",
+      "a_count": 8775,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "diclofenac",
+      "meddra_pt": "systemic lupus erythematosus",
+      "a_count": 8181,
+      "drug_total": 162483,
+      "symptom_total": null,
+      "grand_total": null,
+      "snapshot_date": "2026-12-04",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac"
+    },
+    {
+      "generic_name": "metformin",
+      "meddra_pt": "lactic acidosis",
+      "a_count": 17141,
+      "drug_total": 354745,
+      "symptom_total": 31670,
+      "grand_total": 20692690,
+      "snapshot_date": "2026-09-14",
+      "url": "https://open-pv.org/reaction/lactic-acidosis/",
+      "drug_url": "https://open-pv.org/drug/metformin/",
+      "grand_total_url": "https://open-pv.org/"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "meddra_pt": "myopathy",
+      "a_count": 791,
+      "drug_total": 245741,
+      "symptom_total": 8552,
+      "grand_total": 20692690,
+      "snapshot_date": "2026-09-14",
+      "url": "https://open-pv.org/reaction/myopathy/",
+      "drug_url": "https://open-pv.org/drug/atorvastatin-calcium/",
+      "grand_total_url": "https://open-pv.org/"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "meddra_pt": "gastrointestinal haemorrhage",
+      "a_count": 2645,
+      "drug_total": 269923,
+      "symptom_total": 82984,
+      "grand_total": 20692690,
+      "snapshot_date": "2026-09-14",
+      "url": "https://open-pv.org/reaction/gastrointestinal-haemorrhage/",
+      "drug_url": "https://open-pv.org/drug/ibuprofen/",
+      "grand_total_url": "https://open-pv.org/"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "meddra_pt": "tendon rupture",
+      "a_count": 1254,
+      "drug_total": 91238,
+      "symptom_total": 12216,
+      "grand_total": 20692690,
+      "snapshot_date": "2026-09-14",
+      "url": "https://open-pv.org/reaction/tendon-rupture/",
+      "drug_url": "https://open-pv.org/drug/ciprofloxacin/",
+      "grand_total_url": "https://open-pv.org/"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "meddra_pt": "tendon rupture",
+      "a_count": 756,
+      "drug_total": 59938,
+      "symptom_total": 12216,
+      "grand_total": 20692690,
+      "snapshot_date": "2026-09-14",
+      "url": "https://open-pv.org/reaction/tendon-rupture/",
+      "drug_url": "https://open-pv.org/drug/levofloxacin/",
+      "grand_total_url": "https://open-pv.org/"
+    },
+    {
+      "generic_name": "lisinopril",
+      "meddra_pt": "cough",
+      "a_count": 8164,
+      "drug_total": 304208,
+      "symptom_total": 276106,
+      "grand_total": 20692690,
+      "snapshot_date": "2026-09-14",
+      "url": "https://open-pv.org/reaction/cough/",
+      "drug_url": "https://open-pv.org/drug/lisinopril/",
+      "grand_total_url": "https://open-pv.org/"
+    }
+  ],
+  "brands": [],
+  "rxnorm_cache": [],
+  "provenance": [
+    {
+      "generic_name": "metformin",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/metformin",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "atorvastatin",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/atorvastatin",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "lisinopril",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/lisinopril",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ciprofloxacin",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "ibuprofen",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/ibuprofen",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "paracetamol",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/acetaminophen",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "aspirin",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/aspirin",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "omeprazole",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/omeprazole",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "pantoprazole",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/pantoprazole",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "amoxicillin",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/amoxicillin",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "simvastatin",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/simvastatin",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "naproxen",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/naproxen",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "levofloxacin",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levofloxacin",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "enalapril",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/enalapril",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "levothyroxine",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/levothyroxine",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "diclofenac",
+      "url": "https://pharmacopeia-api.vercel.app/drugs/diclofenac",
+      "source": "Indexed public openFDA-derived FAERS summary (Pharmacopeia). Underlying snapshot date undisclosed; snapshot_date is local extraction date.",
+      "extracted": "2026-12-04"
+    },
+    {
+      "generic_name": "metformin",
+      "url": "https://open-pv.org/reaction/lactic-acidosis/",
+      "source": "OpenPV public openFDA-derived snapshot, 14 Sep 2026. Pair and PT counts on reaction page; matched drug count at https://open-pv.org/drug/metformin/; 20,692,690 reports in total at https://open-pv.org/."
+    },
+    {
+      "generic_name": "atorvastatin",
+      "url": "https://open-pv.org/reaction/myopathy/",
+      "source": "OpenPV public openFDA-derived snapshot, 14 Sep 2026. Pair and PT counts on reaction page; matched drug count at https://open-pv.org/drug/atorvastatin-calcium/; 20,692,690 reports in total at https://open-pv.org/."
+    },
+    {
+      "generic_name": "ibuprofen",
+      "url": "https://open-pv.org/reaction/gastrointestinal-haemorrhage/",
+      "source": "OpenPV public openFDA-derived snapshot, 14 Sep 2026. Pair and PT counts on reaction page; matched drug count at https://open-pv.org/drug/ibuprofen/; 20,692,690 reports in total at https://open-pv.org/."
+    },
+    {
+      "generic_name": "ciprofloxacin",
+      "url": "https://open-pv.org/reaction/tendon-rupture/",
+      "source": "OpenPV public openFDA-derived snapshot, 14 Sep 2026. Pair and PT counts on reaction page; matched drug count at https://open-pv.org/drug/ciprofloxacin/; 20,692,690 reports in total at https://open-pv.org/."
+    },
+    {
+      "generic_name": "levofloxacin",
+      "url": "https://open-pv.org/reaction/tendon-rupture/",
+      "source": "OpenPV public openFDA-derived snapshot, 14 Sep 2026. Pair and PT counts on reaction page; matched drug count at https://open-pv.org/drug/levofloxacin/; 20,692,690 reports in total at https://open-pv.org/."
+    },
+    {
+      "generic_name": "lisinopril",
+      "url": "https://open-pv.org/reaction/cough/",
+      "source": "OpenPV public openFDA-derived snapshot, 14 Sep 2026. Pair and PT counts on reaction page; matched drug count at https://open-pv.org/drug/lisinopril/; 20,692,690 reports in total at https://open-pv.org/."
+    }
+  ]
+}
